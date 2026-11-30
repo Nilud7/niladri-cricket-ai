@@ -211,8 +211,9 @@ dropped key detail, such as "needed 29 from the last over".
 
 **Code:** © 2026 Niladri Deb. All rights reserved. The source is public so it
 can be read and evaluated; reusing or redistributing it needs permission.
-Contact me through [GitHub](https://github.com/Nilud7) if you would like to
-use it.
+To ask about using it, email me at
+[niladri.deb@hotmail.com](mailto:niladri.deb@hotmail.com) or reach me through
+[GitHub](https://github.com/Nilud7).
 
 **Data:** ball-by-ball data from [Cricsheet](https://cricsheet.org/), under
 the Open Data Commons Attribution License. The player attribute list in
