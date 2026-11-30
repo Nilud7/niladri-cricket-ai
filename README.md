@@ -209,13 +209,14 @@ dropped key detail, such as "needed 29 from the last over".
 
 ## Licence and credit
 
-**Code:** © 2026 Niladri Deb. All rights reserved. The source is public so it
-can be read and evaluated; reusing or redistributing it needs permission.
-To ask about using it, email me at
-[niladri.deb@hotmail.com](mailto:niladri.deb@hotmail.com) or reach me through
-[GitHub](https://github.com/Nilud7).
+Licensed under the [PolyForm Noncommercial License 1.0.0](LICENSE).
+Personal, educational, research and other non-commercial use is allowed, with
+credit as the licence requires. Commercial use needs my permission: email
+niladri.deb@hotmail.com.
 
 **Data:** ball-by-ball data from [Cricsheet](https://cricsheet.org/), under
 the Open Data Commons Attribution License. The player attribute list in
 `data/seed/` was compiled by hand for this project; spot-check it before
 relying on matchup answers.
+
+The licence covers the source code only.
