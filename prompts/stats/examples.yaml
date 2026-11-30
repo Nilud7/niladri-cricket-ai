@@ -1,0 +1,10 @@
+# Example questions shown as clickable chips on the /stats page.
+# Served by GET /api/stats/examples. Keep the list to between 4 and 6 items.
+version: 1
+examples:
+  - "Virat Kohli strike rate in the death overs"
+  - "How does Rohit Sharma fare against left-arm spin in the powerplay?"
+  - "Jasprit Bumrah economy in the death overs since 2020"
+  - "Who took the most wickets in 2023?"
+  - "How many matches did Mumbai Indians win in 2020?"
+  - "Highest team totals"

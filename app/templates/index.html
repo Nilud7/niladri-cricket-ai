@@ -1,0 +1,31 @@
+{% extends "base.html" %}
+{% block title %}Cricket AI by Niladri Deb{% endblock %}
+
+{% block content %}
+<section class="intro">
+  <h1>Two tools for a cricket desk</h1>
+  <p class="lede">
+    Both run on open ball-by-ball data and a free language model. Both show their working,
+    so a person can check the result before trusting it.
+  </p>
+</section>
+
+<ul class="tool-list">
+  <li>
+    <h2><a href="{{ url_for('stats.stats_page') }}">Stats assistant</a></h2>
+    <p>
+      Ask a question in plain English, such as how a batter scores against left-arm spin in the powerplay.
+      You get the answer, the result table and the exact SQL that produced it.
+    </p>
+    <p class="for-whom">For analysts, editors and fans who want a number they can verify.</p>
+  </li>
+  <li>
+    <h2><a href="{{ url_for('clips.clips_page') }}">Clip copy</a></h2>
+    <p>
+      Paste the commentary or summary of a clip in Hindi or English. You get English headlines,
+      descriptions and social captions, each checked against its character limit, ready to edit and approve.
+    </p>
+    <p class="for-whom">For social and video editors. Nothing is posted anywhere.</p>
+  </li>
+</ul>
+{% endblock %}

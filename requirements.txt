@@ -1,0 +1,21 @@
+# Runtime dependencies, pinned so a fresh clone behaves like the tested build.
+# Every package here is free and open source.
+#
+# To upgrade: change a pin, run `make test`, and read that package's changelog.
+# sqlglot and duckdb deserve extra care because the SQL guard and the
+# read-only connection depend on their exact behaviour.
+
+Flask==3.1.3
+Flask-Limiter==4.1.1
+duckdb==2.0.0
+sqlglot==30.31.0
+RapidFuzz==3.14.6
+pydantic==2.14.3
+python-dotenv==1.2.4
+PyYAML==6.0.3
+httpx==0.28.1
+google-genai==3.3.0
+
+# Production WSGI server. It does not run on Windows; local development uses
+# Flask's built-in server instead (`make run`).
+gunicorn==27.0.1; sys_platform != "win32"

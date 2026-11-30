@@ -1,0 +1,32 @@
+player_id,name,full_name,batting_hand,bowling_arm,bowling_category,bowling_style
+,AK Verma,Arjun Verma,right,,,
+,S Verma,Sanjay Verma,left,left,spin,left-arm-orthodox
+,RD Mehta,Rohan Mehta,right,right,spin,offbreak
+,JA Short,James Short,left,,,
+,Imran Qureshi,Imran Qureshi,right,right,pace,fast
+,DL Fernando,Dinesh Fernando,right,right,spin,legbreak
+,K Naidoo,Kevin Naidoo,right,right,pace,medium-fast
+,PS Rathore,Pratap Rathore,left,left,pace,fast
+,M Iyer,Mahesh Iyer,right,,,
+,B Gill,Baldev Gill,right,left,spin,left-arm-wrist-spin
+,V Rao (1),Vikram Rao,right,,,
+,LM Carter,Liam Carter,left,,,
+,AB Singh,Amar Singh,right,right,pace,fast
+,C Botha,Chris Botha,right,right,pace,medium
+,E Pillai,Eshan Pillai,right,,,
+,H Malik,Hassan Malik,right,right,spin,offbreak
+,N Perera,Nuwan Perera,left,left,spin,left-arm-orthodox
+,Y Joshi,Yash Joshi,right,right,spin,legbreak
+,O Bennett,Oliver Bennett,left,left,pace,medium-fast
+,Z Haider,Zain Haider,right,right,pace,fast
+,G Singh,Gurpreet Singh,left,,,
+,R Kapadia,Rahul Kapadia,right,,,
+,V Rao (2),Varun Rao,right,,,
+,MJ Head,Marcus Head,left,,,
+,F Ahmed,Faisal Ahmed,right,right,pace,medium-fast
+,D Naidu,Deepak Naidu,right,right,spin,offbreak
+,U Tiwari,Umesh Tiwari,right,right,spin,legbreak
+,A Silva,Asanka Silva,left,left,spin,left-arm-orthodox
+,P Reddy,Praveen Reddy,right,right,pace,fast
+,Q Nel,Quinton Nel,left,left,pace,fast
+,Not In Database,Seed Row Without A Player,right,,,

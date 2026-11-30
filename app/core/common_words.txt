@@ -1,0 +1,81 @@
+# Everyday English and cricket vocabulary, lower case, whitespace separated.
+#
+# Two modules read this list through app/core/vocabulary.py:
+#   - the grounding check: a capitalised word found here is treated as an
+#     ordinary word, not as a name that must appear in the source text;
+#   - the stats entity resolver: a word found here is not tried as a player name.
+#
+# Days and months are deliberately absent: a date in generated copy is a factual
+# claim and must be traceable to the input. Add words freely; removing one makes
+# both checks stricter.
+
+a an the this that these those there here it its it's he she his her him they them their we our us you your i my me
+who whom whose what which when where why how
+and or but nor so yet if then than because while although though unless until since as
+of in on at by for from to into onto with without within about above below under over between among
+through during before after against across around behind beside beyond near off out up down via per versus vs
+is are was were be been being am do does did done doing have has had having will would shall should can could may
+might must not no yes ok okay
+all any both each every few many more most much some several such only own same other another either neither
+one two three four five six seven eight nine ten eleven twelve twenty thirty forty fifty sixty hundred thousand
+first second third fourth fifth sixth seventh eighth ninth tenth last next final finale once twice
+again already also always ever never often still just now today tonight yesterday tomorrow soon later early late
+very too quite rather almost nearly even really truly simply absolutely
+new old big bigger biggest huge massive giant small little tiny long longest short shortest high higher highest
+low lower lowest top bottom best better good great greatest fine brilliant superb stunning stunner sensational
+spectacular special magical magnificent majestic incredible amazing awesome epic classic vintage pure sheer
+perfect clean crisp sweet lovely beautiful classy elegant effortless fearless ruthless relentless clinical
+crucial key vital important decisive priceless timely handy quick quicker quickest fast faster fastest slow
+slower rapid brisk fiery hot cool calm composed cold tense nervy tight close narrow dramatic thrilling thriller
+wild crazy mad unreal unbelievable shocking famous memorable historic rare unique dominant dominating
+commanding strong powerful mighty heavy hard tough brave bold smart sharp safe sure full half whole entire
+total overall average career season seasons year years month week day days night evening afternoon morning
+time times moment moments minute minutes second seconds
+ball balls over overs run runs wicket wickets six sixes four fours boundary boundaries single singles double
+doubles dot dots extra extras wide wides bye byes legbye legbyes no-ball noball noballs catch catches caught
+drop dropped drops stumping stumped bowled lbw run-out runout out not notout innings match matches game games
+contest clash fixture series tournament league cup trophy title titles crown final finals semi semifinal playoff
+playoffs qualifier eliminator knockout round stage group table points win wins won winning winner winners
+victory victories beat beats beating defeat defeats defeated loss losses lose loses lost tie tied draw drawn
+chase chases chased chasing target targets total totals score scores scored scoring scorecard fifty fifties
+half-century century centuries hundred hundreds ton tons duck ducks hat-trick hattrick maiden maidens spell
+spells bowler bowlers bowling batter batters batsman batsmen batting keeper wicketkeeper captain skipper
+fielder fielders fielding all-rounder allrounder opener openers finisher finishers tail tailender spinner
+spinners spin pacer pacers pace seamer seamers seam quick quicks fast-bowler off-spinner leg-spinner offbreak
+legbreak googly doosra carrom yorker yorkers bouncer bouncers slower-ball delivery deliveries length line
+swing swinging reverse stumps stump bails bail bat bats pad pads glove gloves helmet crease pitch ground
+stadium crowd fans supporters home away side sides team teams squad squads xi eleven player players
+umpire umpires review reviews drs decision toss powerplay powerplays death middle slog phase phases
+finish finishes finished start starts started opening open close closes closed end ends ended
+partnership partnerships stand stands strike strikes striker rate rates economy economical expensive
+shot shots stroke strokes drive drives driven pull pulls pulled hook hooks sweep sweeps slog slogs cut cuts
+flick flicks scoop scoops ramp ramps lofted loft lofts smash smashes smashed smashing hit hits hitting
+blast blasts blasted hammer hammers hammered launch launches launched clear clears cleared send sends sent
+dispatch dispatches crunch crunches thump thumps whack whacks club clubs slam slams slammed
+take takes took taken taking grab grabs pluck plucks hold holds held claim claims claimed bag bags bagged
+pick picks picked strike struck remove removes removed dismiss dismisses dismissed dismissal dismissals
+depart departs departed fall falls fell fallen walk walks walked go goes went gone come comes came
+arrive arrives return returns returned bring brings brought reach reaches reached get gets got make makes made
+give gives gave keep keeps kept put puts set sets turn turns turned seal seals sealed clinch clinches clinched
+secure secures secured guide guides guided steer steers lead leads led power powers powered fire fires fired
+rip rips ripped tear tears tore rattle rattles rattled stun stuns stunned shock shocks rock rocks rocked
+light lights lit steal steals stole snatch snatches edge edges edged survive survives survived
+defend defends defended restrict restricts restricted concede concedes conceded leak leaks
+celebrate celebrates celebrated roar roars roared erupt erupts erupted watch watches watched see sees saw seen
+look looks relive enjoy catch-up recap highlights highlight clip clips video replay moment magic masterclass
+heroics carnage fireworks drama show showdown battle duel duels fight fightback comeback collapse
+record records milestone milestones landmark debut debuts form pressure nerve nerves class skill talent
+star stars hero heroes legend legends veteran youngster rookie teenager man men boy boys king kings
+number numbers stat stats statistic statistics figure figures data fact facts answer question
+compare compared comparison list show tell give find many much often fare fares faring do well badly
+most least highest lowest best worst ever all-time alltime record-breaking career-best
+against versus between among with without while batting bowling fielding chasing defending first-innings
+second-innings head-to-head h2h matchup matchups
+ipl t20 t20s t20i odi test tests
+oval park gardens garden arena international cricket association sports complex club academy national memorial
+scored score scorer scorers faced face faces conceded concede dismissed bowled batted bat played play plays
+playing hitting hitter hitters taken wicket-taker wicket-takers run-scorer run-scorers getter getters
+performance performances perform performed record numbers breakdown split splits summary profile
+during across per each every against versus overall combined together alone only except excluding including
+minimum maximum least atleast than above below more less fewer equal under over
+please show me tell list give what's whats who's whos how's

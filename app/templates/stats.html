@@ -1,0 +1,83 @@
+{% extends "base.html" %}
+{% block title %}Stats assistant | Cricket AI by Niladri Deb{% endblock %}
+
+{% block content %}
+<section class="intro">
+  <h1>Ask the scorebook</h1>
+  <p class="lede">
+    Ask about batting, bowling, matchups or results. The answer comes with the SQL that produced it,
+    so you can check exactly what was counted.
+  </p>
+</section>
+
+<form id="ask-form" class="ask-form" novalidate>
+  <label for="question">Your question</label>
+  <div class="ask-row">
+    {# The limit is passed from the server so the page and the API cannot disagree. #}
+    <textarea id="question" name="question" rows="2" maxlength="{{ max_chars }}"
+              placeholder="How does Rohit Sharma fare against left-arm spin in the powerplay?"
+              required></textarea>
+    <button type="submit" id="ask-button" class="button-primary">Ask</button>
+  </div>
+  <p class="hint"><span id="question-count">0</span> of {{ max_chars }} characters</p>
+</form>
+
+<div class="examples">
+  <p id="examples-label">Or try one of these</p>
+  <div id="examples" class="chips" role="group" aria-labelledby="examples-label"></div>
+</div>
+
+{# One live region announces every state change to screen readers. #}
+<section id="status" class="status" role="status" aria-live="polite" hidden></section>
+
+<section id="clarify" class="clarify" hidden>
+  <h2>One thing to settle first</h2>
+  <p id="clarify-question"></p>
+  <div id="clarify-options" class="chips"></div>
+</section>
+
+<section id="result" hidden>
+  <div class="split">
+    <article class="sheet" aria-labelledby="answer-heading">
+      <h2 id="answer-heading">Answer</h2>
+      <p id="answer" class="answer"></p>
+      <dl id="key-numbers" class="key-numbers"></dl>
+      <div id="assumptions-block" hidden>
+        <h3>Assumptions made</h3>
+        <ul id="assumptions" class="badges"></ul>
+      </div>
+      <div id="caveats-block" hidden>
+        <h3>Worth knowing</h3>
+        <ul id="caveats" class="notes"></ul>
+      </div>
+    </article>
+
+    <article class="sheet" aria-labelledby="sql-heading">
+      <div class="sheet-head">
+        <h2 id="sql-heading">SQL that produced it</h2>
+        <button type="button" id="copy-sql" class="button-quiet">Copy SQL</button>
+      </div>
+      <pre class="sql"><code id="sql"></code></pre>
+      <p id="run-meta" class="hint"></p>
+    </article>
+  </div>
+
+  <div class="table-block">
+    <h2>Result table <span id="row-count" class="count"></span></h2>
+    <p id="truncated" class="notice" hidden>More rows matched than can be shown. Add a filter or a limit to narrow it down.</p>
+    <div class="table-scroll" tabindex="0" role="region" aria-label="Result table">
+      <table id="rows" class="ledger"></table>
+    </div>
+  </div>
+</section>
+
+<details class="help" id="help">
+  <summary>What the data contains</summary>
+  <p id="coverage" class="hint"></p>
+  <div id="schema"></div>
+</details>
+{% endblock %}
+
+{% block scripts %}
+<script src="{{ url_for('static', filename='stats.js') }}" defer></script>
+{% endblock %}

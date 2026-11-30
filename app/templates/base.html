@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% block title %}Cricket AI by Niladri Deb{% endblock %}</title>
+  <link rel="icon" type="image/svg+xml" href="{{ url_for('static', filename='favicon.svg') }}">
+  <link rel="stylesheet" href="{{ url_for('static', filename='app.css') }}">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="masthead">
+    <div class="wrap masthead-row">
+      <a class="brand" href="{{ url_for('home.index') }}">Cricket AI <span class="brand-byline">by Niladri Deb</span></a>
+      <nav aria-label="Tools">
+        <a href="{{ url_for('stats.stats_page') }}" {% if active == 'stats' %}aria-current="page"{% endif %}>Stats assistant</a>
+        <a href="{{ url_for('clips.clips_page') }}" {% if active == 'clips' %}aria-current="page"{% endif %}>Clip copy</a>
+      </nav>
+    </div>
+  </header>
+
+  {% if offline_demo %}
+  {# Shown only when LLM_PROVIDER=fake, so canned replies are never mistaken for model output. #}
+  <p class="demo-banner" role="note">
+    Offline demo mode. Replies are canned, not written by a model. Set LLM_PROVIDER to gemini or ollama for real answers.
+  </p>
+  {% endif %}
+
+  <main id="main" class="wrap">
+    {% block content %}{% endblock %}
+  </main>
+
+  <footer class="colophon">
+    <div class="wrap">
+      <p class="credit">
+        Built by Niladri Deb.
+        <a href="https://github.com/Nilud7/niladri-cricket-ai" rel="noopener noreferrer">Source code on GitHub</a>.
+      </p>
+      <p>
+        Ball-by-ball data from <a href="https://cricsheet.org/" rel="noopener noreferrer">Cricsheet</a>,
+        used under the Open Data Commons Attribution License.
+      </p>
+      <p>
+        An independent demo. It is not affiliated with any cricket board, league, team, broadcaster or media company.
+        Copy drafted here is for human review and is never published automatically.
+      </p>
+    </div>
+  </footer>
+
+  <script src="{{ url_for('static', filename='common.js') }}" defer></script>
+  {% block scripts %}{% endblock %}
+</body>
+</html>

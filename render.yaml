@@ -1,0 +1,43 @@
+# Render Blueprint for the public demo. See docs/DEPLOYMENT.md.
+#
+# The Docker build downloads Cricsheet data and builds the database itself, so
+# nothing large lives in the repository. The Gemini key is never written here:
+# `sync: false` makes Render ask for it in the dashboard when the Blueprint is
+# first created.
+services:
+  - type: web
+    # Also the public URL: https://niladri-cricket-ai.onrender.com
+    name: niladri-cricket-ai
+    runtime: docker
+    # Must be explicit: without it Render picks a paid plan.
+    plan: free
+    # Closest region to India. It cannot be changed after creation.
+    region: singapore
+    dockerfilePath: ./Dockerfile
+    dockerContext: .
+    healthCheckPath: /healthz
+    autoDeployTrigger: commit
+    envVars:
+      - key: GEMINI_API_KEY
+        sync: false
+      - key: GEMINI_MODEL
+        value: gemini-3.5-flash-lite
+      - key: LLM_PROVIDER
+        value: gemini
+      # No local Ollama on a hosted service.
+      - key: LLM_FALLBACKS
+        value: ""
+      # Free tier: 512 MB RAM and 0.1 CPU in total.
+      - key: DB_MEMORY_LIMIT_MB
+        value: "150"
+      - key: DB_THREADS
+        value: "1"
+      # A public demo shares one free Gemini quota between all visitors.
+      - key: RATE_LIMIT
+        value: 10/minute
+      # Render's proxy sits in front of the app, so the client address is
+      # read from one X-Forwarded-For hop.
+      - key: TRUSTED_PROXY_HOPS
+        value: "1"
+      - key: LOG_LEVEL
+        value: INFO

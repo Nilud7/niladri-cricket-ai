@@ -1,0 +1,36 @@
+# Tooling configuration only. Runtime dependencies are pinned in requirements.txt.
+
+[tool.ruff]
+target-version = "py311"
+line-length = 100
+extend-exclude = ["data", ".venv"]
+
+[tool.ruff.lint]
+# E/F: pycodestyle and pyflakes. I: import order. B: likely bugs. UP: modern syntax.
+# S: security checks (bandit). SIM: simplifications. C4: comprehensions.
+# PTH: prefer pathlib. RUF: ruff-specific checks.
+select = ["E", "F", "I", "B", "UP", "S", "SIM", "C4", "PTH", "RUF"]
+ignore = [
+    "S101",   # assert is the point of a test suite
+    "RUF001", # Hindi and typographic characters in strings are intentional
+    "RUF002",
+    "RUF003",
+]
+
+[tool.ruff.lint.per-file-ignores]
+# Tests build throwaway SQL and use fixed fake secrets on purpose.
+"tests/**" = ["S105", "S106", "S108", "S608", "S311"]
+# The fixture generator needs reproducible pseudo-randomness, not cryptographic randomness.
+"tests/fixtures/make_fixtures.py" = ["S311", "S324"]
+
+[tool.ruff.format]
+quote-style = "double"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q --strict-markers"
+filterwarnings = [
+    # The Gemini SDK ships a docstring with an invalid escape; it is not our code.
+    "ignore::SyntaxWarning:google.genai.*",
+    "ignore::DeprecationWarning:google.genai.*",
+]

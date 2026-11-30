@@ -1,0 +1,118 @@
+{% extends "base.html" %}
+{% block title %}Clip copy | Cricket AI by Niladri Deb{% endblock %}
+
+{% block content %}
+<section class="intro">
+  <h1>Draft copy for a clip</h1>
+  <p class="lede">
+    Paste what happens in the clip. You get three headlines, three descriptions and three captions in English,
+    each checked against its character limit. You edit and approve; nothing is posted.
+  </p>
+</section>
+
+<form id="clip-form" class="clip-form" novalidate>
+  <label for="clip-text">Clip text</label>
+  <textarea id="clip-text" name="clip_text" rows="7" maxlength="{{ max_chars }}" required
+            placeholder="Commentary, a transcript or a summary, in Hindi or English."></textarea>
+  <p class="hint"><span id="clip-count">0</span> of {{ max_chars }} characters</p>
+
+  <fieldset>
+    <legend>Optional details</legend>
+    <p class="hint">Anything you add here counts as a fact the copy may use.</p>
+    <div class="field-grid">
+      <div>
+        <label for="language">Language of the clip text</label>
+        <select id="language" name="language">
+          <option value="auto">Detect automatically</option>
+          <option value="hi">Hindi</option>
+          <option value="en">English</option>
+        </select>
+      </div>
+      <div>
+        <label for="tone">Tone</label>
+        <select id="tone" name="tone">
+          <option value="neutral">Neutral</option>
+          <option value="energetic">Energetic</option>
+          <option value="analytical">Analytical</option>
+        </select>
+      </div>
+      <div>
+        <label for="event-type">What happens</label>
+        <select id="event-type" name="event_type">
+          <option value="">Not specified</option>
+          <option value="six">Six</option>
+          <option value="four">Four</option>
+          <option value="wicket">Wicket</option>
+          <option value="fifty">Fifty</option>
+          <option value="hundred">Hundred</option>
+          <option value="catch">Catch</option>
+          <option value="run out">Run out</option>
+          <option value="other">Something else</option>
+        </select>
+      </div>
+      <div>
+        <label for="match">Match</label>
+        <input id="match" name="match" type="text" maxlength="120" autocomplete="off">
+      </div>
+      <div>
+        <label for="teams">Teams, separated by commas</label>
+        <input id="teams" name="teams" type="text" maxlength="130" autocomplete="off">
+      </div>
+      <div>
+        <label for="players">Players, separated by commas</label>
+        <input id="players" name="players" type="text" maxlength="380" autocomplete="off">
+      </div>
+      <div>
+        <label for="over">Over</label>
+        <input id="over" name="over" type="text" maxlength="10" autocomplete="off">
+      </div>
+      <div>
+        <label for="score">Score</label>
+        <input id="score" name="score" type="text" maxlength="40" autocomplete="off">
+      </div>
+    </div>
+    <label class="check">
+      <input id="verify-stats" name="verify_stats" type="checkbox">
+      Add one career number from the database for the first player named
+    </label>
+  </fieldset>
+
+  <button type="submit" id="draft-button" class="button-primary">Draft copy</button>
+</form>
+
+<section id="clip-status" class="status" role="status" aria-live="polite" hidden></section>
+
+<section id="draft" hidden>
+  <ul id="notices" class="notes" hidden></ul>
+
+  <article id="gloss-panel" class="sheet" hidden>
+    <h2>What the model understood</h2>
+    <p class="hint">An English reading of the Hindi text. If this is wrong, the copy below will be wrong too.</p>
+    <p id="gloss" class="gloss"></p>
+    <p id="low-confidence" class="notice" hidden>
+      Some names could not be matched to a known player. Check their spelling before approving anything.
+    </p>
+  </article>
+
+  <article id="stat-panel" class="sheet" hidden>
+    <h2>Number from the database</h2>
+    <p id="stat-text"></p>
+    <pre class="sql"><code id="stat-sql"></code></pre>
+  </article>
+
+  <div id="groups"></div>
+
+  <div class="review-bar">
+    <button type="button" id="save-review" class="button-primary">Save decisions</button>
+    <p id="review-status" class="hint" role="status" aria-live="polite"></p>
+    <p id="exports" hidden>
+      <a id="export-json" href="#" download>Download approved as JSON</a>
+      <a id="export-csv" href="#" download>Download approved as CSV</a>
+    </p>
+  </div>
+</section>
+{% endblock %}
+
+{% block scripts %}
+<script src="{{ url_for('static', filename='clips.js') }}" defer></script>
+{% endblock %}

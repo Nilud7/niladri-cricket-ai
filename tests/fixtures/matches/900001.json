@@ -1,0 +1,2944 @@
+{
+ "meta": {
+  "data_version": "1.2.0",
+  "created": "2023-04-05",
+  "revision": 1
+ },
+ "info": {
+  "balls_per_over": 6,
+  "city": "Lakeview",
+  "dates": [
+   "2023-04-05"
+  ],
+  "event": {
+   "name": "Fixture Premier League",
+   "match_number": 1
+  },
+  "gender": "male",
+  "match_type": "T20",
+  "officials": {
+   "umpires": [
+    "U Pereira",
+    "U Ncube"
+   ]
+  },
+  "outcome": {
+   "winner": "Northern Falcons",
+   "by": {
+    "runs": 40
+   }
+  },
+  "overs": 20,
+  "player_of_match": [
+   "RD Mehta"
+  ],
+  "players": {
+   "Northern Falcons": [
+    "AK Verma",
+    "S Verma",
+    "RD Mehta",
+    "T Okafor",
+    "JA Short",
+    "Imran Qureshi",
+    "DL Fernando",
+    "K Naidoo",
+    "PS Rathore",
+    "M Iyer",
+    "B Gill"
+   ],
+   "Coastal Kings": [
+    "V Rao",
+    "LM Carter",
+    "AB Singh",
+    "C Botha",
+    "E Pillai",
+    "H Malik",
+    "N Perera",
+    "Y Joshi",
+    "O Bennett",
+    "Z Haider",
+    "W Khumalo"
+   ]
+  },
+  "registry": {
+   "people": {
+    "AK Verma": "1e6b9b2a",
+    "S Verma": "0ecf57db",
+    "RD Mehta": "195a3c08",
+    "T Okafor": "3a0e644c",
+    "JA Short": "d05933bf",
+    "Imran Qureshi": "bffaca39",
+    "DL Fernando": "31d64581",
+    "K Naidoo": "f196d89b",
+    "PS Rathore": "313dbf18",
+    "M Iyer": "0272f0cf",
+    "B Gill": "69a0b7d3",
+    "V Rao": "b01bba74",
+    "LM Carter": "5c4baf6b",
+    "AB Singh": "05c28119",
+    "C Botha": "bd88e4cf",
+    "E Pillai": "15c7549d",
+    "H Malik": "2a103872",
+    "N Perera": "a68304a6",
+    "Y Joshi": "d4df2ff0",
+    "O Bennett": "01e5e9e6",
+    "Z Haider": "edba9e7b",
+    "W Khumalo": "446af6aa",
+    "U Pereira": "33b0b770",
+    "U Ncube": "016f41ed"
+   }
+  },
+  "season": "2023",
+  "team_type": "club",
+  "teams": [
+   "Northern Falcons",
+   "Coastal Kings"
+  ],
+  "toss": {
+   "decision": "bat",
+   "winner": "Northern Falcons"
+  },
+  "venue": "Riverside Oval"
+ },
+ "innings": [
+  {
+   "team": "Northern Falcons",
+   "overs": [
+    {
+     "over": 0,
+     "deliveries": [
+      {
+       "actual_delivery": "0.1",
+       "batter": "AK Verma",
+       "bowler": "Z Haider",
+       "non_striker": "S Verma",
+       "runs": {
+        "batter": 4,
+        "extras": 0,
+        "total": 4
+       }
+      },
+      {
+       "actual_delivery": "0.2",
+       "batter": "AK Verma",
+       "bowler": "Z Haider",
+       "non_striker": "S Verma",
+       "runs": {
+        "batter": 0,
+        "extras": 1,
+        "total": 1
+       },
+       "extras": {
+        "wides": 1
+       }
+      },
+      {
+       "actual_delivery": "0.2",
+       "batter": "AK Verma",
+       "bowler": "Z Haider",
+       "non_striker": "S Verma",
+       "runs": {
+        "batter": 6,
+        "extras": 1,
+        "total": 7
+       },
+       "extras": {
+        "noballs": 1
+       }
+      },
+      {
+       "actual_delivery": "0.2",
+       "batter": "AK Verma",
+       "bowler": "Z Haider",
+       "non_striker": "S Verma",
+       "runs": {
+        "batter": 0,
+        "extras": 1,
+        "total": 1
+       },
+       "extras": {
+        "legbyes": 1
+       }
+      },
+      {
+       "actual_delivery": "0.3",
+       "batter": "S Verma",
+       "bowler": "Z Haider",
+       "non_striker": "AK Verma",
+       "runs": {
+        "batter": 0,
+        "extras": 2,
+        "total": 2
+       },
+       "extras": {
+        "byes": 2
+       }
+      },
+      {
+       "actual_delivery": "0.4",
+       "batter": "S Verma",
+       "bowler": "Z Haider",
+       "non_striker": "AK Verma",
+       "runs": {
+        "batter": 0,
+        "extras": 0,
+        "total": 0
+       }
+      },
+      {
+       "actual_delivery": "0.5",
+       "batter": "S Verma",
+       "bowler": "Z Haider",
+       "non_striker": "AK Verma",
+       "runs": {
+        "batter": 0,
+        "extras": 0,
+        "total": 0
+       },
+       "wickets": [
+        {
+         "player_out": "S Verma",
+         "kind": "bowled"
+        }
+       ]
+      },
+      {
+       "actual_delivery": "0.6",
+       "batter": "RD Mehta",
+       "bowler": "Z Haider",
+       "non_striker": "AK Verma",
+       "runs": {
+        "batter": 4,
+        "extras": 0,
+        "total": 4,
+        "non_boundary": true
+       }
+      }
+     ]
+    },
+    {
+     "over": 1,
+     "deliveries": [
+      {
+       "actual_delivery": "1.1",
+       "batter": "AK Verma",
+       "bowler": "H Malik",
+       "non_striker": "RD Mehta",
+       "runs": {
+        "batter": 1,
+        "extras": 0,
+        "total": 1
+       }
+      },
+      {
+       "actual_delivery": "1.2",
+       "batter": "RD Mehta",
+       "bowler": "H Malik",
+       "non_striker": "AK Verma",
+       "runs": {
+        "batter": 0,
+        "extras": 0,
+        "total": 0
+       }
+      },
+      {
+       "actual_delivery": "1.3",
+       "batter": "RD Mehta",
+       "bowler": "H Malik",
+       "non_striker": "AK Verma",
+       "runs": {
+        "batter": 4,
+        "extras": 0,
+        "total": 4
+       }
+      },
+      {
+       "actual_delivery": "1.4",
+       "batter": "RD Mehta",
+       "bowler": "H Malik",
+       "non_striker": "AK Verma",
+       "runs": {
+        "batter": 1,
+        "extras": 0,
+        "total": 1
+       }
+      },
+      {
+       "actual_delivery": "1.5",
+       "batter": "AK Verma",
+       "bowler": "H Malik",
+       "non_striker": "RD Mehta",
+       "runs": {
+        "batter": 1,
+        "extras": 0,
+        "total": 1
+       }
+      },
+      {
+       "actual_delivery": "1.6",
+       "batter": "RD Mehta",
+       "bowler": "H Malik",
+       "non_striker": "AK Verma",
+       "runs": {
+        "batter": 1,
+        "extras": 0,
+        "total": 1
+       }
+      }
+     ]
+    },
+    {
+     "over": 2,
+     "deliveries": [
+      {
+       "actual_delivery": "2.1",
+       "batter": "RD Mehta",
+       "bowler": "N Perera",
+       "non_striker": "AK Verma",
+       "runs": {
+        "batter": 1,
+        "extras": 0,
+        "total": 1
+       }
+      },
+      {
+       "actual_delivery": "2.2",
+       "batter": "AK Verma",
+       "bowler": "N Perera",
+       "non_striker": "RD Mehta",
+       "runs": {
+        "batter": 1,
+        "extras": 0,
+        "total": 1
+       }
+      },
+      {
+       "actual_delivery": "2.3",
+       "batter": "RD Mehta",
+       "bowler": "N Perera",
+       "non_striker": "AK Verma",
+       "runs": {
+        "batter": 0,
+        "extras": 0,
+        "total": 0
+       }
+      },
+      {
+       "actual_delivery": "2.4",
+       "batter": "RD Mehta",
+       "bowler": "N Perera",
+       "non_striker": "AK Verma",
+       "runs": {
+        "batter": 1,
+        "extras": 0,
+        "total": 1
+       }
+      },
+      {
+       "actual_delivery": "2.5",
+       "batter": "AK Verma",
+       "bowler": "N Perera",
+       "non_striker": "RD Mehta",
+       "runs": {
+        "batter": 6,
+        "extras": 0,
+        "total": 6
+       }
+      },
+      {
+       "actual_delivery": "2.6",
+       "batter": "AK Verma",
+       "bowler": "N Perera",
+       "non_striker": "RD Mehta",
+       "runs": {
+        "batter": 2,
+        "extras": 0,
+        "total": 2
+       }
+      }
+     ]
+    },
+    {
+     "over": 3,
+     "deliveries": [
+      {
+       "actual_delivery": "3.1",
+       "batter": "RD Mehta",
+       "bowler": "Y Joshi",
+       "non_striker": "AK Verma",
+       "runs": {
+        "batter": 6,
+        "extras": 0,
+        "total": 6
+       }
+      },
+      {
+       "actual_delivery": "3.2",
+       "batter": "RD Mehta",
+       "bowler": "Y Joshi",
+       "non_striker": "AK Verma",
+       "runs": {
+        "batter": 4,
+        "extras": 0,
+        "total": 4
+       }
+      },
+      {
+       "actual_delivery": "3.3",
+       "batter": "RD Mehta",
+       "bowler": "Y Joshi",
+       "non_striker": "AK Verma",
+       "runs": {
+        "batter": 4,
+        "extras": 0,
+        "total": 4
+       }
+      },
+      {
+       "actual_delivery": "3.4",
+       "batter": "RD Mehta",
+       "bowler": "Y Joshi",
+       "non_striker": "AK Verma",
+       "runs": {
+        "batter": 4,
+        "extras": 0,
+        "total": 4
+       }
+      },
+      {
+       "actual_delivery": "3.5",
+       "batter": "RD Mehta",
+       "bowler": "Y Joshi",
+       "non_striker": "AK Verma",
+       "runs": {
+        "batter": 0,
+        "extras": 0,
+        "total": 0
+       }
+      },
+      {
+       "actual_delivery": "3.6",
+       "batter": "RD Mehta",
+       "bowler": "Y Joshi",
+       "non_striker": "AK Verma",
+       "runs": {
+        "batter": 1,
+        "extras": 0,
+        "total": 1
+       }
+      }
+     ]
+    },
+    {
+     "over": 4,
+     "deliveries": [
+      {
+       "actual_delivery": "4.1",
+       "batter": "RD Mehta",
+       "bowler": "O Bennett",
+       "non_striker": "AK Verma",
+       "runs": {
+        "batter": 1,
+        "extras": 0,
+        "total": 1
+       }
+      },
+      {
+       "actual_delivery": "4.2",
+       "batter": "AK Verma",
+       "bowler": "O Bennett",
+       "non_striker": "RD Mehta",
+       "runs": {
+        "batter": 1,
+        "extras": 0,
+        "total": 1
+       }
+      },
+      {
+       "actual_delivery": "4.3",
+       "batter": "RD Mehta",
+       "bowler": "O Bennett",
+       "non_striker": "AK Verma",
+       "runs": {
+        "batter": 0,
+        "extras": 1,
+        "total": 1
+       },
+       "extras": {
+        "byes": 1
+       }
+      },
+      {
+       "actual_delivery": "4.4",
+       "batter": "AK Verma",
+       "bowler": "O Bennett",
+       "non_striker": "RD Mehta",
+       "runs": {
+        "batter": 4,
+        "extras": 0,
+        "total": 4
+       }
+      },
+      {
+       "actual_delivery": "4.5",
+       "batter": "AK Verma",
+       "bowler": "O Bennett",
+       "non_striker": "RD Mehta",
+       "runs": {
+        "batter": 0,
+        "extras": 0,
+        "total": 0
+       }
+      },
+      {
+       "actual_delivery": "4.6",
+       "batter": "AK Verma",
+       "bowler": "O Bennett",
+       "non_striker": "RD Mehta",
+       "runs": {
+        "batter": 1,
+        "extras": 0,
+        "total": 1
+       }
+      }
+     ]
+    },
+    {
+     "over": 5,
+     "deliveries": [
+      {
+       "actual_delivery": "5.1",
+       "batter": "AK Verma",
+       "bowler": "W Khumalo",
+       "non_striker": "RD Mehta",
+       "runs": {
+        "batter": 1,
+        "extras": 0,
+        "total": 1
+       }
+      },
+      {
+       "actual_delivery": "5.2",
+       "batter": "RD Mehta",
+       "bowler": "W Khumalo",
+       "non_striker": "AK Verma",
+       "runs": {
+        "batter": 0,
+        "extras": 0,
+        "total": 0
+       }
+      },
+      {
+       "actual_delivery": "5.3",
+       "batter": "RD Mehta",
+       "bowler": "W Khumalo",
+       "non_striker": "AK Verma",
+       "runs": {
+        "batter": 1,
+        "extras": 0,
+        "total": 1
+       }
+      },
+      {
+       "actual_delivery": "5.4",
+       "batter": "AK Verma",
+       "bowler": "W Khumalo",
+       "non_striker": "RD Mehta",
+       "runs": {
+        "batter": 1,
+        "extras": 0,
+        "total": 1
+       }
+      },
+      {
+       "actual_delivery": "5.5",
+       "batter": "RD Mehta",
+       "bowler": "W Khumalo",
+       "non_striker": "AK Verma",
+       "runs": {
+        "batter": 1,
+        "extras": 0,
+        "total": 1
+       }
+      },
+      {
+       "actual_delivery": "5.6",
+       "batter": "AK Verma",
+       "bowler": "W Khumalo",
+       "non_striker": "RD Mehta",
+       "runs": {
+        "batter": 4,
+        "extras": 0,
+        "total": 4
+       }
+      }
+     ]
+    },
+    {
+     "over": 6,
+     "deliveries": [
+      {
+       "actual_delivery": "6.1",
+       "batter": "RD Mehta",
+       "bowler": "Z Haider",
+       "non_striker": "AK Verma",
+       "runs": {
+        "batter": 4,
+        "extras": 0,
+        "total": 4
+       }
+      },
+      {
+       "actual_delivery": "6.2",
+       "batter": "RD Mehta",
+       "bowler": "Z Haider",
+       "non_striker": "AK Verma",
+       "runs": {
+        "batter": 1,
+        "extras": 0,
+        "total": 1
+       }
+      },
+      {
+       "actual_delivery": "6.3",
+       "batter": "AK Verma",
+       "bowler": "Z Haider",
+       "non_striker": "RD Mehta",
+       "runs": {
+        "batter": 1,
+        "extras": 0,
+        "total": 1
+       }
+      },
+      {
+       "actual_delivery": "6.4",
+       "batter": "RD Mehta",
+       "bowler": "Z Haider",
+       "non_striker": "AK Verma",
+       "runs": {
+        "batter": 1,
+        "extras": 0,
+        "total": 1
+       }
+      },
+      {
+       "actual_delivery": "6.5",
+       "batter": "AK Verma",
+       "bowler": "Z Haider",
+       "non_striker": "RD Mehta",
+       "runs": {
+        "batter": 0,
+        "extras": 0,
+        "total": 0
+       }
+      },
+      {
+       "actual_delivery": "6.6",
+       "batter": "AK Verma",
+       "bowler": "Z Haider",
+       "non_striker": "RD Mehta",
+       "runs": {
+        "batter": 1,
+        "extras": 0,
+        "total": 1
+       }
+      }
+     ]
+    },
+    {
+     "over": 7,
+     "deliveries": [
+      {
+       "actual_delivery": "7.1",
+       "batter": "AK Verma",
+       "bowler": "H Malik",
+       "non_striker": "RD Mehta",
+       "runs": {
+        "batter": 0,
+        "extras": 0,
+        "total": 0
+       }
+      },
+      {
+       "actual_delivery": "7.2",
+       "batter": "AK Verma",
+       "bowler": "H Malik",
+       "non_striker": "RD Mehta",
+       "runs": {
+        "batter": 0,
+        "extras": 0,
+        "total": 0
+       },
+       "wickets": [
+        {
+         "player_out": "AK Verma",
+         "kind": "caught"
+        }
+       ]
+      },
+      {
+       "actual_delivery": "7.3",
+       "batter": "T Okafor",
+       "bowler": "H Malik",
+       "non_striker": "RD Mehta",
+       "runs": {
+        "batter": 1,
+        "extras": 0,
+        "total": 1
+       }
+      },
+      {
+       "actual_delivery": "7.4",
+       "batter": "RD Mehta",
+       "bowler": "H Malik",
+       "non_striker": "T Okafor",
+       "runs": {
+        "batter": 1,
+        "extras": 0,
+        "total": 1
+       }
+      },
+      {
+       "actual_delivery": "7.5",
+       "batter": "T Okafor",
+       "bowler": "H Malik",
+       "non_striker": "RD Mehta",
+       "runs": {
+        "batter": 1,
+        "extras": 0,
+        "total": 1
+       }
+      },
+      {
+       "actual_delivery": "7.6",
+       "batter": "RD Mehta",
+       "bowler": "H Malik",
+       "non_striker": "T Okafor",
+       "runs": {
+        "batter": 0,
+        "extras": 0,
+        "total": 0
+       }
+      }
+     ]
+    },
+    {
+     "over": 8,
+     "deliveries": [
+      {
+       "actual_delivery": "8.1",
+       "batter": "T Okafor",
+       "bowler": "N Perera",
+       "non_striker": "RD Mehta",
+       "runs": {
+        "batter": 4,
+        "extras": 0,
+        "total": 4
+       }
+      },
+      {
+       "actual_delivery": "8.2",
+       "batter": "T Okafor",
+       "bowler": "N Perera",
+       "non_striker": "RD Mehta",
+       "runs": {
+        "batter": 0,
+        "extras": 0,
+        "total": 0
+       }
+      },
+      {
+       "actual_delivery": "8.3",
+       "batter": "T Okafor",
+       "bowler": "N Perera",
+       "non_striker": "RD Mehta",
+       "runs": {
+        "batter": 4,
+        "extras": 0,
+        "total": 4
+       }
+      },
+      {
+       "actual_delivery": "8.4",
+       "batter": "T Okafor",
+       "bowler": "N Perera",
+       "non_striker": "RD Mehta",
+       "runs": {
+        "batter": 4,
+        "extras": 0,
+        "total": 4
+       }
+      },
+      {
+       "actual_delivery": "8.5",
+       "batter": "T Okafor",
+       "bowler": "N Perera",
+       "non_striker": "RD Mehta",
+       "runs": {
+        "batter": 0,
+        "extras": 0,
+        "total": 0
+       }
+      },
+      {
+       "actual_delivery": "8.6",
+       "batter": "T Okafor",
+       "bowler": "N Perera",
+       "non_striker": "RD Mehta",
+       "runs": {
+        "batter": 0,
+        "extras": 0,
+        "total": 0
+       },
+       "wickets": [
+        {
+         "player_out": "T Okafor",
+         "kind": "lbw"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "over": 9,
+     "deliveries": [
+      {
+       "actual_delivery": "9.1",
+       "batter": "RD Mehta",
+       "bowler": "Y Joshi",
+       "non_striker": "JA Short",
+       "runs": {
+        "batter": 6,
+        "extras": 0,
+        "total": 6
+       }
+      },
+      {
+       "actual_delivery": "9.2",
+       "batter": "RD Mehta",
+       "bowler": "Y Joshi",
+       "non_striker": "JA Short",
+       "runs": {
+        "batter": 1,
+        "extras": 0,
+        "total": 1
+       }
+      },
+      {
+       "actual_delivery": "9.3",
+       "batter": "JA Short",
+       "bowler": "Y Joshi",
+       "non_striker": "RD Mehta",
+       "runs": {
+        "batter": 0,
+        "extras": 0,
+        "total": 0
+       }
+      },
+      {
+       "actual_delivery": "9.4",
+       "batter": "JA Short",
+       "bowler": "Y Joshi",
+       "non_striker": "RD Mehta",
+       "runs": {
+        "batter": 0,
+        "extras": 0,
+        "total": 0
+       }
+      },
+      {
+       "actual_delivery": "9.5",
+       "batter": "JA Short",
+       "bowler": "Y Joshi",
+       "non_striker": "RD Mehta",
+       "runs": {
+        "batter": 0,
+        "extras": 0,
+        "total": 0
+       }
+      },
+      {
+       "actual_delivery": "9.6",
+       "batter": "JA Short",
+       "bowler": "Y Joshi",
+       "non_striker": "RD Mehta",
+       "runs": {
+        "batter": 0,
+        "extras": 1,
+        "total": 1
+       },
+       "extras": {
+        "byes": 1
+       }
+      }
+     ]
+    },
+    {
+     "over": 10,
+     "deliveries": [
+      {
+       "actual_delivery": "10.1",
+       "batter": "JA Short",
+       "bowler": "O Bennett",
+       "non_striker": "RD Mehta",
+       "runs": {
+        "batter": 1,
+        "extras": 0,
+        "total": 1
+       }
+      },
+      {
+       "actual_delivery": "10.2",
+       "batter": "RD Mehta",
+       "bowler": "O Bennett",
+       "non_striker": "JA Short",
+       "runs": {
+        "batter": 1,
+        "extras": 0,
+        "total": 1
+       }
+      },
+      {
+       "actual_delivery": "10.3",
+       "batter": "JA Short",
+       "bowler": "O Bennett",
+       "non_striker": "RD Mehta",
+       "runs": {
+        "batter": 1,
+        "extras": 0,
+        "total": 1
+       }
+      },
+      {
+       "actual_delivery": "10.4",
+       "batter": "RD Mehta",
+       "bowler": "O Bennett",
+       "non_striker": "JA Short",
+       "runs": {
+        "batter": 1,
+        "extras": 0,
+        "total": 1
+       }
+      },
+      {
+       "actual_delivery": "10.5",
+       "batter": "JA Short",
+       "bowler": "O Bennett",
+       "non_striker": "RD Mehta",
+       "runs": {
+        "batter": 0,
+        "extras": 0,
+        "total": 0
+       }
+      },
+      {
+       "actual_delivery": "10.6",
+       "batter": "JA Short",
+       "bowler": "O Bennett",
+       "non_striker": "RD Mehta",
+       "runs": {
+        "batter": 0,
+        "extras": 1,
+        "total": 1
+       },
+       "extras": {
+        "wides": 1
+       }
+      },
+      {
+       "actual_delivery": "10.6",
+       "batter": "JA Short",
+       "bowler": "O Bennett",
+       "non_striker": "RD Mehta",
+       "runs": {
+        "batter": 0,
+        "extras": 0,
+        "total": 0
+       },
+       "wickets": [
+        {
+         "player_out": "JA Short",
+         "kind": "caught"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "over": 11,
+     "deliveries": [
+      {
+       "actual_delivery": "11.1",
+       "batter": "RD Mehta",
+       "bowler": "W Khumalo",
+       "non_striker": "Imran Qureshi",
+       "runs": {
+        "batter": 1,
+        "extras": 0,
+        "total": 1
+       }
+      },
+      {
+       "actual_delivery": "11.2",
+       "batter": "Imran Qureshi",
+       "bowler": "W Khumalo",
+       "non_striker": "RD Mehta",
+       "runs": {
+        "batter": 0,
+        "extras": 0,
+        "total": 0
+       }
+      },
+      {
+       "actual_delivery": "11.3",
+       "batter": "Imran Qureshi",
+       "bowler": "W Khumalo",
+       "non_striker": "RD Mehta",
+       "runs": {
+        "batter": 0,
+        "extras": 0,
+        "total": 0
+       },
+       "wickets": [
+        {
+         "player_out": "Imran Qureshi",
+         "kind": "stumped"
+        }
+       ]
+      },
+      {
+       "actual_delivery": "11.4",
+       "batter": "DL Fernando",
+       "bowler": "W Khumalo",
+       "non_striker": "RD Mehta",
+       "runs": {
+        "batter": 1,
+        "extras": 0,
+        "total": 1
+       }
+      },
+      {
+       "actual_delivery": "11.5",
+       "batter": "RD Mehta",
+       "bowler": "W Khumalo",
+       "non_striker": "DL Fernando",
+       "runs": {
+        "batter": 0,
+        "extras": 0,
+        "total": 0
+       },
+       "wickets": [
+        {
+         "player_out": "RD Mehta",
+         "kind": "run out"
+        }
+       ]
+      },
+      {
+       "actual_delivery": "11.6",
+       "batter": "K Naidoo",
+       "bowler": "W Khumalo",
+       "non_striker": "DL Fernando",
+       "runs": {
+        "batter": 0,
+        "extras": 0,
+        "total": 0
+       },
+       "wickets": [
+        {
+         "player_out": "K Naidoo",
+         "kind": "caught"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "over": 12,
+     "deliveries": [
+      {
+       "actual_delivery": "12.1",
+       "batter": "DL Fernando",
+       "bowler": "Z Haider",
+       "non_striker": "PS Rathore",
+       "runs": {
+        "batter": 1,
+        "extras": 0,
+        "total": 1
+       }
+      },
+      {
+       "actual_delivery": "12.2",
+       "batter": "PS Rathore",
+       "bowler": "Z Haider",
+       "non_striker": "DL Fernando",
+       "runs": {
+        "batter": 6,
+        "extras": 0,
+        "total": 6
+       }
+      },
+      {
+       "actual_delivery": "12.3",
+       "batter": "PS Rathore",
+       "bowler": "Z Haider",
+       "non_striker": "DL Fernando",
+       "runs": {
+        "batter": 2,
+        "extras": 0,
+        "total": 2
+       }
+      },
+      {
+       "actual_delivery": "12.4",
+       "batter": "PS Rathore",
+       "bowler": "Z Haider",
+       "non_striker": "DL Fernando",
+       "runs": {
+        "batter": 2,
+        "extras": 0,
+        "total": 2
+       }
+      },
+      {
+       "actual_delivery": "12.5",
+       "batter": "PS Rathore",
+       "bowler": "Z Haider",
+       "non_striker": "DL Fernando",
+       "runs": {
+        "batter": 0,
+        "extras": 0,
+        "total": 0
+       },
+       "wickets": [
+        {
+         "player_out": "PS Rathore",
+         "kind": "caught"
+        }
+       ]
+      },
+      {
+       "actual_delivery": "12.6",
+       "batter": "M Iyer",
+       "bowler": "Z Haider",
+       "non_striker": "DL Fernando",
+       "runs": {
+        "batter": 0,
+        "extras": 0,
+        "total": 0
+       },
+       "wickets": [
+        {
+         "player_out": "M Iyer",
+         "kind": "caught"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "over": 13,
+     "deliveries": [
+      {
+       "actual_delivery": "13.1",
+       "batter": "DL Fernando",
+       "bowler": "H Malik",
+       "non_striker": "B Gill",
+       "runs": {
+        "batter": 0,
+        "extras": 0,
+        "total": 0
+       }
+      },
+      {
+       "actual_delivery": "13.2",
+       "batter": "DL Fernando",
+       "bowler": "H Malik",
+       "non_striker": "B Gill",
+       "runs": {
+        "batter": 1,
+        "extras": 0,
+        "total": 1
+       }
+      },
+      {
+       "actual_delivery": "13.3",
+       "batter": "B Gill",
+       "bowler": "H Malik",
+       "non_striker": "DL Fernando",
+       "runs": {
+        "batter": 1,
+        "extras": 0,
+        "total": 1
+       }
+      },
+      {
+       "actual_delivery": "13.4",
+       "batter": "DL Fernando",
+       "bowler": "H Malik",
+       "non_striker": "B Gill",
+       "runs": {
+        "batter": 3,
+        "extras": 0,
+        "total": 3
+       }
+      },
+      {
+       "actual_delivery": "13.5",
+       "batter": "B Gill",
+       "bowler": "H Malik",
+       "non_striker": "DL Fernando",
+       "runs": {
+        "batter": 1,
+        "extras": 0,
+        "total": 1
+       }
+      },
+      {
+       "actual_delivery": "13.6",
+       "batter": "DL Fernando",
+       "bowler": "H Malik",
+       "non_striker": "B Gill",
+       "runs": {
+        "batter": 0,
+        "extras": 0,
+        "total": 0
+       }
+      }
+     ]
+    },
+    {
+     "over": 14,
+     "deliveries": [
+      {
+       "actual_delivery": "14.1",
+       "batter": "B Gill",
+       "bowler": "N Perera",
+       "non_striker": "DL Fernando",
+       "runs": {
+        "batter": 2,
+        "extras": 0,
+        "total": 2
+       }
+      },
+      {
+       "actual_delivery": "14.2",
+       "batter": "B Gill",
+       "bowler": "N Perera",
+       "non_striker": "DL Fernando",
+       "runs": {
+        "batter": 4,
+        "extras": 0,
+        "total": 4
+       }
+      },
+      {
+       "actual_delivery": "14.3",
+       "batter": "B Gill",
+       "bowler": "N Perera",
+       "non_striker": "DL Fernando",
+       "runs": {
+        "batter": 4,
+        "extras": 0,
+        "total": 4
+       }
+      },
+      {
+       "actual_delivery": "14.4",
+       "batter": "B Gill",
+       "bowler": "N Perera",
+       "non_striker": "DL Fernando",
+       "runs": {
+        "batter": 4,
+        "extras": 0,
+        "total": 4
+       }
+      },
+      {
+       "actual_delivery": "14.5",
+       "batter": "B Gill",
+       "bowler": "N Perera",
+       "non_striker": "DL Fernando",
+       "runs": {
+        "batter": 4,
+        "extras": 0,
+        "total": 4
+       }
+      },
+      {
+       "actual_delivery": "14.6",
+       "batter": "B Gill",
+       "bowler": "N Perera",
+       "non_striker": "DL Fernando",
+       "runs": {
+        "batter": 0,
+        "extras": 0,
+        "total": 0
+       }
+      }
+     ]
+    },
+    {
+     "over": 15,
+     "deliveries": [
+      {
+       "actual_delivery": "15.1",
+       "batter": "DL Fernando",
+       "bowler": "Y Joshi",
+       "non_striker": "B Gill",
+       "runs": {
+        "batter": 1,
+        "extras": 0,
+        "total": 1
+       }
+      },
+      {
+       "actual_delivery": "15.2",
+       "batter": "B Gill",
+       "bowler": "Y Joshi",
+       "non_striker": "DL Fernando",
+       "runs": {
+        "batter": 4,
+        "extras": 0,
+        "total": 4
+       }
+      },
+      {
+       "actual_delivery": "15.3",
+       "batter": "B Gill",
+       "bowler": "Y Joshi",
+       "non_striker": "DL Fernando",
+       "runs": {
+        "batter": 1,
+        "extras": 0,
+        "total": 1
+       }
+      },
+      {
+       "actual_delivery": "15.4",
+       "batter": "DL Fernando",
+       "bowler": "Y Joshi",
+       "non_striker": "B Gill",
+       "runs": {
+        "batter": 1,
+        "extras": 0,
+        "total": 1
+       }
+      },
+      {
+       "actual_delivery": "15.5",
+       "batter": "B Gill",
+       "bowler": "Y Joshi",
+       "non_striker": "DL Fernando",
+       "runs": {
+        "batter": 2,
+        "extras": 0,
+        "total": 2
+       }
+      },
+      {
+       "actual_delivery": "15.6",
+       "batter": "B Gill",
+       "bowler": "Y Joshi",
+       "non_striker": "DL Fernando",
+       "runs": {
+        "batter": 0,
+        "extras": 1,
+        "total": 1
+       },
+       "extras": {
+        "wides": 1
+       }
+      },
+      {
+       "actual_delivery": "15.6",
+       "batter": "B Gill",
+       "bowler": "Y Joshi",
+       "non_striker": "DL Fernando",
+       "runs": {
+        "batter": 0,
+        "extras": 0,
+        "total": 0
+       }
+      }
+     ]
+    },
+    {
+     "over": 16,
+     "deliveries": [
+      {
+       "actual_delivery": "16.1",
+       "batter": "DL Fernando",
+       "bowler": "O Bennett",
+       "non_striker": "B Gill",
+       "runs": {
+        "batter": 0,
+        "extras": 0,
+        "total": 0
+       },
+       "wickets": [
+        {
+         "player_out": "DL Fernando",
+         "kind": "bowled"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "powerplays": [
+    {
+     "from": 0.1,
+     "to": 5.6,
+     "type": "mandatory"
+    }
+   ]
+  },
+  {
+   "team": "Coastal Kings",
+   "overs": [
+    {
+     "over": 0,
+     "deliveries": [
+      {
+       "actual_delivery": "0.1",
+       "batter": "V Rao",
+       "bowler": "Imran Qureshi",
+       "non_striker": "LM Carter",
+       "runs": {
+        "batter": 0,
+        "extras": 0,
+        "total": 0
+       }
+      },
+      {
+       "actual_delivery": "0.2",
+       "batter": "V Rao",
+       "bowler": "Imran Qureshi",
+       "non_striker": "LM Carter",
+       "runs": {
+        "batter": 0,
+        "extras": 0,
+        "total": 0
+       },
+       "wickets": [
+        {
+         "player_out": "V Rao",
+         "kind": "caught"
+        }
+       ]
+      },
+      {
+       "actual_delivery": "0.3",
+       "batter": "AB Singh",
+       "bowler": "Imran Qureshi",
+       "non_striker": "LM Carter",
+       "runs": {
+        "batter": 1,
+        "extras": 0,
+        "total": 1
+       }
+      },
+      {
+       "actual_delivery": "0.4",
+       "batter": "LM Carter",
+       "bowler": "Imran Qureshi",
+       "non_striker": "AB Singh",
+       "runs": {
+        "batter": 0,
+        "extras": 0,
+        "total": 0
+       },
+       "wickets": [
+        {
+         "player_out": "LM Carter",
+         "kind": "hit wicket"
+        }
+       ]
+      },
+      {
+       "actual_delivery": "0.5",
+       "batter": "C Botha",
+       "bowler": "Imran Qureshi",
+       "non_striker": "AB Singh",
+       "runs": {
+        "batter": 0,
+        "extras": 0,
+        "total": 0
+       }
+      },
+      {
+       "actual_delivery": "0.6",
+       "batter": "C Botha",
+       "bowler": "Imran Qureshi",
+       "non_striker": "AB Singh",
+       "runs": {
+        "batter": 0,
+        "extras": 0,
+        "total": 0
+       }
+      }
+     ]
+    },
+    {
+     "over": 1,
+     "deliveries": [
+      {
+       "actual_delivery": "1.1",
+       "batter": "AB Singh",
+       "bowler": "DL Fernando",
+       "non_striker": "C Botha",
+       "runs": {
+        "batter": 1,
+        "extras": 0,
+        "total": 1
+       }
+      },
+      {
+       "actual_delivery": "1.2",
+       "batter": "C Botha",
+       "bowler": "DL Fernando",
+       "non_striker": "AB Singh",
+       "runs": {
+        "batter": 6,
+        "extras": 0,
+        "total": 6
+       }
+      },
+      {
+       "actual_delivery": "1.3",
+       "batter": "C Botha",
+       "bowler": "DL Fernando",
+       "non_striker": "AB Singh",
+       "runs": {
+        "batter": 0,
+        "extras": 0,
+        "total": 0
+       }
+      },
+      {
+       "actual_delivery": "1.4",
+       "batter": "C Botha",
+       "bowler": "DL Fernando",
+       "non_striker": "AB Singh",
+       "runs": {
+        "batter": 0,
+        "extras": 0,
+        "total": 0
+       }
+      },
+      {
+       "actual_delivery": "1.5",
+       "batter": "C Botha",
+       "bowler": "DL Fernando",
+       "non_striker": "AB Singh",
+       "runs": {
+        "batter": 0,
+        "extras": 0,
+        "total": 0
+       }
+      },
+      {
+       "actual_delivery": "1.6",
+       "batter": "C Botha",
+       "bowler": "DL Fernando",
+       "non_striker": "AB Singh",
+       "runs": {
+        "batter": 0,
+        "extras": 0,
+        "total": 0
+       }
+      }
+     ]
+    },
+    {
+     "over": 2,
+     "deliveries": [
+      {
+       "actual_delivery": "2.1",
+       "batter": "AB Singh",
+       "bowler": "K Naidoo",
+       "non_striker": "C Botha",
+       "runs": {
+        "batter": 0,
+        "extras": 0,
+        "total": 0
+       }
+      },
+      {
+       "actual_delivery": "2.2",
+       "batter": "AB Singh",
+       "bowler": "K Naidoo",
+       "non_striker": "C Botha",
+       "runs": {
+        "batter": 0,
+        "extras": 0,
+        "total": 0
+       }
+      },
+      {
+       "actual_delivery": "2.3",
+       "batter": "AB Singh",
+       "bowler": "K Naidoo",
+       "non_striker": "C Botha",
+       "runs": {
+        "batter": 1,
+        "extras": 0,
+        "total": 1
+       }
+      },
+      {
+       "actual_delivery": "2.4",
+       "batter": "C Botha",
+       "bowler": "K Naidoo",
+       "non_striker": "AB Singh",
+       "runs": {
+        "batter": 1,
+        "extras": 0,
+        "total": 1
+       }
+      },
+      {
+       "actual_delivery": "2.5",
+       "batter": "AB Singh",
+       "bowler": "K Naidoo",
+       "non_striker": "C Botha",
+       "runs": {
+        "batter": 1,
+        "extras": 0,
+        "total": 1
+       }
+      },
+      {
+       "actual_delivery": "2.6",
+       "batter": "C Botha",
+       "bowler": "K Naidoo",
+       "non_striker": "AB Singh",
+       "runs": {
+        "batter": 0,
+        "extras": 1,
+        "total": 1
+       },
+       "extras": {
+        "wides": 1
+       }
+      },
+      {
+       "actual_delivery": "2.6",
+       "batter": "C Botha",
+       "bowler": "K Naidoo",
+       "non_striker": "AB Singh",
+       "runs": {
+        "batter": 1,
+        "extras": 0,
+        "total": 1
+       }
+      }
+     ]
+    },
+    {
+     "over": 3,
+     "deliveries": [
+      {
+       "actual_delivery": "3.1",
+       "batter": "C Botha",
+       "bowler": "PS Rathore",
+       "non_striker": "AB Singh",
+       "runs": {
+        "batter": 0,
+        "extras": 0,
+        "total": 0
+       },
+       "wickets": [
+        {
+         "player_out": "C Botha",
+         "kind": "caught"
+        }
+       ]
+      },
+      {
+       "actual_delivery": "3.2",
+       "batter": "E Pillai",
+       "bowler": "PS Rathore",
+       "non_striker": "AB Singh",
+       "runs": {
+        "batter": 0,
+        "extras": 0,
+        "total": 0
+       }
+      },
+      {
+       "actual_delivery": "3.3",
+       "batter": "E Pillai",
+       "bowler": "PS Rathore",
+       "non_striker": "AB Singh",
+       "runs": {
+        "batter": 4,
+        "extras": 0,
+        "total": 4
+       }
+      },
+      {
+       "actual_delivery": "3.4",
+       "batter": "E Pillai",
+       "bowler": "PS Rathore",
+       "non_striker": "AB Singh",
+       "runs": {
+        "batter": 0,
+        "extras": 0,
+        "total": 0
+       }
+      },
+      {
+       "actual_delivery": "3.5",
+       "batter": "E Pillai",
+       "bowler": "PS Rathore",
+       "non_striker": "AB Singh",
+       "runs": {
+        "batter": 1,
+        "extras": 0,
+        "total": 1
+       }
+      },
+      {
+       "actual_delivery": "3.6",
+       "batter": "AB Singh",
+       "bowler": "PS Rathore",
+       "non_striker": "E Pillai",
+       "runs": {
+        "batter": 4,
+        "extras": 0,
+        "total": 4
+       }
+      }
+     ]
+    },
+    {
+     "over": 4,
+     "deliveries": [
+      {
+       "actual_delivery": "4.1",
+       "batter": "E Pillai",
+       "bowler": "M Iyer",
+       "non_striker": "AB Singh",
+       "runs": {
+        "batter": 4,
+        "extras": 0,
+        "total": 4
+       }
+      },
+      {
+       "actual_delivery": "4.2",
+       "batter": "E Pillai",
+       "bowler": "M Iyer",
+       "non_striker": "AB Singh",
+       "runs": {
+        "batter": 1,
+        "extras": 0,
+        "total": 1
+       }
+      },
+      {
+       "actual_delivery": "4.3",
+       "batter": "AB Singh",
+       "bowler": "M Iyer",
+       "non_striker": "E Pillai",
+       "runs": {
+        "batter": 0,
+        "extras": 0,
+        "total": 0
+       }
+      },
+      {
+       "actual_delivery": "4.4",
+       "batter": "AB Singh",
+       "bowler": "M Iyer",
+       "non_striker": "E Pillai",
+       "runs": {
+        "batter": 1,
+        "extras": 0,
+        "total": 1
+       }
+      },
+      {
+       "actual_delivery": "4.5",
+       "batter": "E Pillai",
+       "bowler": "M Iyer",
+       "non_striker": "AB Singh",
+       "runs": {
+        "batter": 0,
+        "extras": 0,
+        "total": 0
+       }
+      },
+      {
+       "actual_delivery": "4.6",
+       "batter": "E Pillai",
+       "bowler": "M Iyer",
+       "non_striker": "AB Singh",
+       "runs": {
+        "batter": 1,
+        "extras": 0,
+        "total": 1
+       }
+      }
+     ]
+    },
+    {
+     "over": 5,
+     "deliveries": [
+      {
+       "actual_delivery": "5.1",
+       "batter": "E Pillai",
+       "bowler": "B Gill",
+       "non_striker": "AB Singh",
+       "runs": {
+        "batter": 0,
+        "extras": 0,
+        "total": 0
+       }
+      },
+      {
+       "actual_delivery": "5.2",
+       "batter": "E Pillai",
+       "bowler": "B Gill",
+       "non_striker": "AB Singh",
+       "runs": {
+        "batter": 2,
+        "extras": 0,
+        "total": 2
+       }
+      },
+      {
+       "actual_delivery": "5.3",
+       "batter": "E Pillai",
+       "bowler": "B Gill",
+       "non_striker": "AB Singh",
+       "runs": {
+        "batter": 0,
+        "extras": 0,
+        "total": 0
+       }
+      },
+      {
+       "actual_delivery": "5.4",
+       "batter": "E Pillai",
+       "bowler": "B Gill",
+       "non_striker": "AB Singh",
+       "runs": {
+        "batter": 4,
+        "extras": 0,
+        "total": 4
+       }
+      },
+      {
+       "actual_delivery": "5.5",
+       "batter": "E Pillai",
+       "bowler": "B Gill",
+       "non_striker": "AB Singh",
+       "runs": {
+        "batter": 2,
+        "extras": 0,
+        "total": 2
+       }
+      },
+      {
+       "actual_delivery": "5.6",
+       "batter": "E Pillai",
+       "bowler": "B Gill",
+       "non_striker": "AB Singh",
+       "runs": {
+        "batter": 0,
+        "extras": 0,
+        "total": 0
+       }
+      }
+     ]
+    },
+    {
+     "over": 6,
+     "deliveries": [
+      {
+       "actual_delivery": "6.1",
+       "batter": "AB Singh",
+       "bowler": "Imran Qureshi",
+       "non_striker": "E Pillai",
+       "runs": {
+        "batter": 0,
+        "extras": 0,
+        "total": 0
+       }
+      },
+      {
+       "actual_delivery": "6.2",
+       "batter": "AB Singh",
+       "bowler": "Imran Qureshi",
+       "non_striker": "E Pillai",
+       "runs": {
+        "batter": 1,
+        "extras": 0,
+        "total": 1
+       }
+      },
+      {
+       "actual_delivery": "6.3",
+       "batter": "E Pillai",
+       "bowler": "Imran Qureshi",
+       "non_striker": "AB Singh",
+       "runs": {
+        "batter": 0,
+        "extras": 0,
+        "total": 0
+       }
+      },
+      {
+       "actual_delivery": "6.4",
+       "batter": "E Pillai",
+       "bowler": "Imran Qureshi",
+       "non_striker": "AB Singh",
+       "runs": {
+        "batter": 0,
+        "extras": 0,
+        "total": 0
+       }
+      },
+      {
+       "actual_delivery": "6.5",
+       "batter": "E Pillai",
+       "bowler": "Imran Qureshi",
+       "non_striker": "AB Singh",
+       "runs": {
+        "batter": 0,
+        "extras": 0,
+        "total": 0
+       }
+      },
+      {
+       "actual_delivery": "6.6",
+       "batter": "E Pillai",
+       "bowler": "Imran Qureshi",
+       "non_striker": "AB Singh",
+       "runs": {
+        "batter": 0,
+        "extras": 0,
+        "total": 0
+       },
+       "wickets": [
+        {
+         "player_out": "E Pillai",
+         "kind": "caught"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "over": 7,
+     "deliveries": [
+      {
+       "actual_delivery": "7.1",
+       "batter": "AB Singh",
+       "bowler": "DL Fernando",
+       "non_striker": "H Malik",
+       "runs": {
+        "batter": 0,
+        "extras": 0,
+        "total": 0
+       }
+      },
+      {
+       "actual_delivery": "7.2",
+       "batter": "AB Singh",
+       "bowler": "DL Fernando",
+       "non_striker": "H Malik",
+       "runs": {
+        "batter": 1,
+        "extras": 0,
+        "total": 1
+       }
+      },
+      {
+       "actual_delivery": "7.3",
+       "batter": "H Malik",
+       "bowler": "DL Fernando",
+       "non_striker": "AB Singh",
+       "runs": {
+        "batter": 0,
+        "extras": 0,
+        "total": 0
+       },
+       "wickets": [
+        {
+         "player_out": "H Malik",
+         "kind": "caught"
+        }
+       ]
+      },
+      {
+       "actual_delivery": "7.4",
+       "batter": "N Perera",
+       "bowler": "DL Fernando",
+       "non_striker": "AB Singh",
+       "runs": {
+        "batter": 0,
+        "extras": 0,
+        "total": 0
+       },
+       "wickets": [
+        {
+         "player_out": "N Perera",
+         "kind": "caught"
+        }
+       ]
+      },
+      {
+       "actual_delivery": "7.5",
+       "batter": "Y Joshi",
+       "bowler": "DL Fernando",
+       "non_striker": "AB Singh",
+       "runs": {
+        "batter": 0,
+        "extras": 0,
+        "total": 0
+       }
+      },
+      {
+       "actual_delivery": "7.6",
+       "batter": "Y Joshi",
+       "bowler": "DL Fernando",
+       "non_striker": "AB Singh",
+       "runs": {
+        "batter": 2,
+        "extras": 0,
+        "total": 2
+       }
+      }
+     ]
+    },
+    {
+     "over": 8,
+     "deliveries": [
+      {
+       "actual_delivery": "8.1",
+       "batter": "AB Singh",
+       "bowler": "K Naidoo",
+       "non_striker": "Y Joshi",
+       "runs": {
+        "batter": 1,
+        "extras": 0,
+        "total": 1
+       }
+      },
+      {
+       "actual_delivery": "8.2",
+       "batter": "Y Joshi",
+       "bowler": "K Naidoo",
+       "non_striker": "AB Singh",
+       "runs": {
+        "batter": 0,
+        "extras": 0,
+        "total": 0
+       }
+      },
+      {
+       "actual_delivery": "8.3",
+       "batter": "Y Joshi",
+       "bowler": "K Naidoo",
+       "non_striker": "AB Singh",
+       "runs": {
+        "batter": 1,
+        "extras": 0,
+        "total": 1
+       }
+      },
+      {
+       "actual_delivery": "8.4",
+       "batter": "AB Singh",
+       "bowler": "K Naidoo",
+       "non_striker": "Y Joshi",
+       "runs": {
+        "batter": 0,
+        "extras": 0,
+        "total": 0
+       }
+      },
+      {
+       "actual_delivery": "8.5",
+       "batter": "AB Singh",
+       "bowler": "K Naidoo",
+       "non_striker": "Y Joshi",
+       "runs": {
+        "batter": 1,
+        "extras": 0,
+        "total": 1
+       }
+      },
+      {
+       "actual_delivery": "8.6",
+       "batter": "Y Joshi",
+       "bowler": "K Naidoo",
+       "non_striker": "AB Singh",
+       "runs": {
+        "batter": 0,
+        "extras": 0,
+        "total": 0
+       }
+      }
+     ]
+    },
+    {
+     "over": 9,
+     "deliveries": [
+      {
+       "actual_delivery": "9.1",
+       "batter": "AB Singh",
+       "bowler": "PS Rathore",
+       "non_striker": "Y Joshi",
+       "runs": {
+        "batter": 1,
+        "extras": 0,
+        "total": 1
+       }
+      },
+      {
+       "actual_delivery": "9.2",
+       "batter": "Y Joshi",
+       "bowler": "PS Rathore",
+       "non_striker": "AB Singh",
+       "runs": {
+        "batter": 1,
+        "extras": 0,
+        "total": 1
+       }
+      },
+      {
+       "actual_delivery": "9.3",
+       "batter": "AB Singh",
+       "bowler": "PS Rathore",
+       "non_striker": "Y Joshi",
+       "runs": {
+        "batter": 1,
+        "extras": 0,
+        "total": 1
+       }
+      },
+      {
+       "actual_delivery": "9.4",
+       "batter": "Y Joshi",
+       "bowler": "PS Rathore",
+       "non_striker": "AB Singh",
+       "runs": {
+        "batter": 0,
+        "extras": 0,
+        "total": 0
+       }
+      },
+      {
+       "actual_delivery": "9.5",
+       "batter": "Y Joshi",
+       "bowler": "PS Rathore",
+       "non_striker": "AB Singh",
+       "runs": {
+        "batter": 0,
+        "extras": 1,
+        "total": 1
+       },
+       "extras": {
+        "wides": 1
+       }
+      },
+      {
+       "actual_delivery": "9.5",
+       "batter": "Y Joshi",
+       "bowler": "PS Rathore",
+       "non_striker": "AB Singh",
+       "runs": {
+        "batter": 0,
+        "extras": 0,
+        "total": 0
+       }
+      },
+      {
+       "actual_delivery": "9.6",
+       "batter": "Y Joshi",
+       "bowler": "PS Rathore",
+       "non_striker": "AB Singh",
+       "runs": {
+        "batter": 0,
+        "extras": 0,
+        "total": 0
+       }
+      }
+     ]
+    },
+    {
+     "over": 10,
+     "deliveries": [
+      {
+       "actual_delivery": "10.1",
+       "batter": "AB Singh",
+       "bowler": "M Iyer",
+       "non_striker": "Y Joshi",
+       "runs": {
+        "batter": 0,
+        "extras": 0,
+        "total": 0
+       }
+      },
+      {
+       "actual_delivery": "10.2",
+       "batter": "AB Singh",
+       "bowler": "M Iyer",
+       "non_striker": "Y Joshi",
+       "runs": {
+        "batter": 2,
+        "extras": 0,
+        "total": 2
+       }
+      },
+      {
+       "actual_delivery": "10.3",
+       "batter": "AB Singh",
+       "bowler": "M Iyer",
+       "non_striker": "Y Joshi",
+       "runs": {
+        "batter": 1,
+        "extras": 0,
+        "total": 1
+       }
+      },
+      {
+       "actual_delivery": "10.4",
+       "batter": "Y Joshi",
+       "bowler": "M Iyer",
+       "non_striker": "AB Singh",
+       "runs": {
+        "batter": 0,
+        "extras": 0,
+        "total": 0
+       }
+      },
+      {
+       "actual_delivery": "10.5",
+       "batter": "Y Joshi",
+       "bowler": "M Iyer",
+       "non_striker": "AB Singh",
+       "runs": {
+        "batter": 0,
+        "extras": 0,
+        "total": 0
+       }
+      },
+      {
+       "actual_delivery": "10.6",
+       "batter": "Y Joshi",
+       "bowler": "M Iyer",
+       "non_striker": "AB Singh",
+       "runs": {
+        "batter": 0,
+        "extras": 0,
+        "total": 0
+       }
+      }
+     ]
+    },
+    {
+     "over": 11,
+     "deliveries": [
+      {
+       "actual_delivery": "11.1",
+       "batter": "AB Singh",
+       "bowler": "B Gill",
+       "non_striker": "Y Joshi",
+       "runs": {
+        "batter": 0,
+        "extras": 0,
+        "total": 0
+       }
+      },
+      {
+       "actual_delivery": "11.2",
+       "batter": "AB Singh",
+       "bowler": "B Gill",
+       "non_striker": "Y Joshi",
+       "runs": {
+        "batter": 1,
+        "extras": 0,
+        "total": 1
+       }
+      },
+      {
+       "actual_delivery": "11.3",
+       "batter": "Y Joshi",
+       "bowler": "B Gill",
+       "non_striker": "AB Singh",
+       "runs": {
+        "batter": 0,
+        "extras": 0,
+        "total": 0
+       },
+       "wickets": [
+        {
+         "player_out": "Y Joshi",
+         "kind": "hit wicket"
+        }
+       ]
+      },
+      {
+       "actual_delivery": "11.4",
+       "batter": "O Bennett",
+       "bowler": "B Gill",
+       "non_striker": "AB Singh",
+       "runs": {
+        "batter": 1,
+        "extras": 0,
+        "total": 1
+       }
+      },
+      {
+       "actual_delivery": "11.5",
+       "batter": "AB Singh",
+       "bowler": "B Gill",
+       "non_striker": "O Bennett",
+       "runs": {
+        "batter": 2,
+        "extras": 0,
+        "total": 2
+       }
+      },
+      {
+       "actual_delivery": "11.6",
+       "batter": "AB Singh",
+       "bowler": "B Gill",
+       "non_striker": "O Bennett",
+       "runs": {
+        "batter": 0,
+        "extras": 0,
+        "total": 0
+       }
+      }
+     ]
+    },
+    {
+     "over": 12,
+     "deliveries": [
+      {
+       "actual_delivery": "12.1",
+       "batter": "O Bennett",
+       "bowler": "Imran Qureshi",
+       "non_striker": "AB Singh",
+       "runs": {
+        "batter": 0,
+        "extras": 0,
+        "total": 0
+       }
+      },
+      {
+       "actual_delivery": "12.2",
+       "batter": "O Bennett",
+       "bowler": "Imran Qureshi",
+       "non_striker": "AB Singh",
+       "runs": {
+        "batter": 1,
+        "extras": 0,
+        "total": 1
+       }
+      },
+      {
+       "actual_delivery": "12.3",
+       "batter": "AB Singh",
+       "bowler": "Imran Qureshi",
+       "non_striker": "O Bennett",
+       "runs": {
+        "batter": 1,
+        "extras": 0,
+        "total": 1
+       }
+      },
+      {
+       "actual_delivery": "12.4",
+       "batter": "O Bennett",
+       "bowler": "Imran Qureshi",
+       "non_striker": "AB Singh",
+       "runs": {
+        "batter": 0,
+        "extras": 0,
+        "total": 0
+       }
+      },
+      {
+       "actual_delivery": "12.5",
+       "batter": "O Bennett",
+       "bowler": "Imran Qureshi",
+       "non_striker": "AB Singh",
+       "runs": {
+        "batter": 0,
+        "extras": 0,
+        "total": 0
+       }
+      },
+      {
+       "actual_delivery": "12.6",
+       "batter": "O Bennett",
+       "bowler": "Imran Qureshi",
+       "non_striker": "AB Singh",
+       "runs": {
+        "batter": 4,
+        "extras": 0,
+        "total": 4
+       }
+      }
+     ]
+    },
+    {
+     "over": 13,
+     "deliveries": [
+      {
+       "actual_delivery": "13.1",
+       "batter": "AB Singh",
+       "bowler": "DL Fernando",
+       "non_striker": "O Bennett",
+       "runs": {
+        "batter": 0,
+        "extras": 0,
+        "total": 0
+       }
+      },
+      {
+       "actual_delivery": "13.2",
+       "batter": "AB Singh",
+       "bowler": "DL Fernando",
+       "non_striker": "O Bennett",
+       "runs": {
+        "batter": 0,
+        "extras": 0,
+        "total": 0
+       }
+      },
+      {
+       "actual_delivery": "13.3",
+       "batter": "AB Singh",
+       "bowler": "DL Fernando",
+       "non_striker": "O Bennett",
+       "runs": {
+        "batter": 0,
+        "extras": 0,
+        "total": 0
+       },
+       "wickets": [
+        {
+         "player_out": "AB Singh",
+         "kind": "caught"
+        }
+       ]
+      },
+      {
+       "actual_delivery": "13.4",
+       "batter": "Z Haider",
+       "bowler": "DL Fernando",
+       "non_striker": "O Bennett",
+       "runs": {
+        "batter": 1,
+        "extras": 0,
+        "total": 1
+       }
+      },
+      {
+       "actual_delivery": "13.5",
+       "batter": "O Bennett",
+       "bowler": "DL Fernando",
+       "non_striker": "Z Haider",
+       "runs": {
+        "batter": 1,
+        "extras": 0,
+        "total": 1
+       }
+      },
+      {
+       "actual_delivery": "13.6",
+       "batter": "Z Haider",
+       "bowler": "DL Fernando",
+       "non_striker": "O Bennett",
+       "runs": {
+        "batter": 1,
+        "extras": 0,
+        "total": 1
+       }
+      }
+     ]
+    },
+    {
+     "over": 14,
+     "deliveries": [
+      {
+       "actual_delivery": "14.1",
+       "batter": "Z Haider",
+       "bowler": "K Naidoo",
+       "non_striker": "O Bennett",
+       "runs": {
+        "batter": 1,
+        "extras": 0,
+        "total": 1
+       }
+      },
+      {
+       "actual_delivery": "14.2",
+       "batter": "O Bennett",
+       "bowler": "K Naidoo",
+       "non_striker": "Z Haider",
+       "runs": {
+        "batter": 2,
+        "extras": 0,
+        "total": 2
+       }
+      },
+      {
+       "actual_delivery": "14.3",
+       "batter": "O Bennett",
+       "bowler": "K Naidoo",
+       "non_striker": "Z Haider",
+       "runs": {
+        "batter": 1,
+        "extras": 0,
+        "total": 1
+       }
+      },
+      {
+       "actual_delivery": "14.4",
+       "batter": "Z Haider",
+       "bowler": "K Naidoo",
+       "non_striker": "O Bennett",
+       "runs": {
+        "batter": 4,
+        "extras": 1,
+        "total": 5
+       },
+       "extras": {
+        "noballs": 1
+       }
+      },
+      {
+       "actual_delivery": "14.4",
+       "batter": "Z Haider",
+       "bowler": "K Naidoo",
+       "non_striker": "O Bennett",
+       "runs": {
+        "batter": 2,
+        "extras": 0,
+        "total": 2
+       }
+      },
+      {
+       "actual_delivery": "14.5",
+       "batter": "Z Haider",
+       "bowler": "K Naidoo",
+       "non_striker": "O Bennett",
+       "runs": {
+        "batter": 1,
+        "extras": 0,
+        "total": 1
+       }
+      },
+      {
+       "actual_delivery": "14.6",
+       "batter": "O Bennett",
+       "bowler": "K Naidoo",
+       "non_striker": "Z Haider",
+       "runs": {
+        "batter": 1,
+        "extras": 0,
+        "total": 1
+       }
+      }
+     ]
+    },
+    {
+     "over": 15,
+     "deliveries": [
+      {
+       "actual_delivery": "15.1",
+       "batter": "O Bennett",
+       "bowler": "PS Rathore",
+       "non_striker": "Z Haider",
+       "runs": {
+        "batter": 1,
+        "extras": 0,
+        "total": 1
+       }
+      },
+      {
+       "actual_delivery": "15.2",
+       "batter": "Z Haider",
+       "bowler": "PS Rathore",
+       "non_striker": "O Bennett",
+       "runs": {
+        "batter": 2,
+        "extras": 0,
+        "total": 2
+       }
+      },
+      {
+       "actual_delivery": "15.3",
+       "batter": "Z Haider",
+       "bowler": "PS Rathore",
+       "non_striker": "O Bennett",
+       "runs": {
+        "batter": 0,
+        "extras": 0,
+        "total": 0
+       }
+      },
+      {
+       "actual_delivery": "15.4",
+       "batter": "Z Haider",
+       "bowler": "PS Rathore",
+       "non_striker": "O Bennett",
+       "runs": {
+        "batter": 0,
+        "extras": 0,
+        "total": 0
+       },
+       "wickets": [
+        {
+         "player_out": "Z Haider",
+         "kind": "bowled"
+        }
+       ]
+      },
+      {
+       "actual_delivery": "15.5",
+       "batter": "W Khumalo",
+       "bowler": "PS Rathore",
+       "non_striker": "O Bennett",
+       "runs": {
+        "batter": 0,
+        "extras": 0,
+        "total": 0
+       }
+      },
+      {
+       "actual_delivery": "15.6",
+       "batter": "W Khumalo",
+       "bowler": "PS Rathore",
+       "non_striker": "O Bennett",
+       "runs": {
+        "batter": 1,
+        "extras": 0,
+        "total": 1
+       }
+      }
+     ]
+    },
+    {
+     "over": 16,
+     "deliveries": [
+      {
+       "actual_delivery": "16.1",
+       "batter": "W Khumalo",
+       "bowler": "M Iyer",
+       "non_striker": "O Bennett",
+       "runs": {
+        "batter": 0,
+        "extras": 0,
+        "total": 0
+       }
+      },
+      {
+       "actual_delivery": "16.2",
+       "batter": "W Khumalo",
+       "bowler": "M Iyer",
+       "non_striker": "O Bennett",
+       "runs": {
+        "batter": 1,
+        "extras": 0,
+        "total": 1
+       }
+      },
+      {
+       "actual_delivery": "16.3",
+       "batter": "O Bennett",
+       "bowler": "M Iyer",
+       "non_striker": "W Khumalo",
+       "runs": {
+        "batter": 6,
+        "extras": 0,
+        "total": 6
+       }
+      },
+      {
+       "actual_delivery": "16.4",
+       "batter": "O Bennett",
+       "bowler": "M Iyer",
+       "non_striker": "W Khumalo",
+       "runs": {
+        "batter": 1,
+        "extras": 0,
+        "total": 1
+       }
+      },
+      {
+       "actual_delivery": "16.5",
+       "batter": "W Khumalo",
+       "bowler": "M Iyer",
+       "non_striker": "O Bennett",
+       "runs": {
+        "batter": 0,
+        "extras": 0,
+        "total": 0
+       }
+      },
+      {
+       "actual_delivery": "16.6",
+       "batter": "W Khumalo",
+       "bowler": "M Iyer",
+       "non_striker": "O Bennett",
+       "runs": {
+        "batter": 0,
+        "extras": 0,
+        "total": 0
+       }
+      }
+     ]
+    },
+    {
+     "over": 17,
+     "deliveries": [
+      {
+       "actual_delivery": "17.1",
+       "batter": "O Bennett",
+       "bowler": "B Gill",
+       "non_striker": "W Khumalo",
+       "runs": {
+        "batter": 0,
+        "extras": 0,
+        "total": 0
+       }
+      },
+      {
+       "actual_delivery": "17.2",
+       "batter": "O Bennett",
+       "bowler": "B Gill",
+       "non_striker": "W Khumalo",
+       "runs": {
+        "batter": 1,
+        "extras": 0,
+        "total": 1
+       }
+      },
+      {
+       "actual_delivery": "17.3",
+       "batter": "W Khumalo",
+       "bowler": "B Gill",
+       "non_striker": "O Bennett",
+       "runs": {
+        "batter": 4,
+        "extras": 1,
+        "total": 5
+       },
+       "extras": {
+        "noballs": 1
+       }
+      },
+      {
+       "actual_delivery": "17.3",
+       "batter": "W Khumalo",
+       "bowler": "B Gill",
+       "non_striker": "O Bennett",
+       "runs": {
+        "batter": 4,
+        "extras": 0,
+        "total": 4
+       }
+      },
+      {
+       "actual_delivery": "17.4",
+       "batter": "W Khumalo",
+       "bowler": "B Gill",
+       "non_striker": "O Bennett",
+       "runs": {
+        "batter": 1,
+        "extras": 0,
+        "total": 1
+       }
+      },
+      {
+       "actual_delivery": "17.5",
+       "batter": "O Bennett",
+       "bowler": "B Gill",
+       "non_striker": "W Khumalo",
+       "runs": {
+        "batter": 0,
+        "extras": 0,
+        "total": 0
+       }
+      },
+      {
+       "actual_delivery": "17.6",
+       "batter": "O Bennett",
+       "bowler": "B Gill",
+       "non_striker": "W Khumalo",
+       "runs": {
+        "batter": 0,
+        "extras": 0,
+        "total": 0
+       }
+      }
+     ]
+    },
+    {
+     "over": 18,
+     "deliveries": [
+      {
+       "actual_delivery": "18.1",
+       "batter": "W Khumalo",
+       "bowler": "Imran Qureshi",
+       "non_striker": "O Bennett",
+       "runs": {
+        "batter": 1,
+        "extras": 0,
+        "total": 1
+       }
+      },
+      {
+       "actual_delivery": "18.2",
+       "batter": "O Bennett",
+       "bowler": "Imran Qureshi",
+       "non_striker": "W Khumalo",
+       "runs": {
+        "batter": 4,
+        "extras": 0,
+        "total": 4
+       }
+      },
+      {
+       "actual_delivery": "18.3",
+       "batter": "O Bennett",
+       "bowler": "Imran Qureshi",
+       "non_striker": "W Khumalo",
+       "runs": {
+        "batter": 0,
+        "extras": 0,
+        "total": 0
+       }
+      },
+      {
+       "actual_delivery": "18.4",
+       "batter": "O Bennett",
+       "bowler": "Imran Qureshi",
+       "non_striker": "W Khumalo",
+       "runs": {
+        "batter": 2,
+        "extras": 0,
+        "total": 2
+       }
+      },
+      {
+       "actual_delivery": "18.5",
+       "batter": "O Bennett",
+       "bowler": "Imran Qureshi",
+       "non_striker": "W Khumalo",
+       "runs": {
+        "batter": 4,
+        "extras": 0,
+        "total": 4
+       }
+      },
+      {
+       "actual_delivery": "18.6",
+       "batter": "O Bennett",
+       "bowler": "Imran Qureshi",
+       "non_striker": "W Khumalo",
+       "runs": {
+        "batter": 0,
+        "extras": 0,
+        "total": 0
+       }
+      }
+     ]
+    },
+    {
+     "over": 19,
+     "deliveries": [
+      {
+       "actual_delivery": "19.1",
+       "batter": "W Khumalo",
+       "bowler": "DL Fernando",
+       "non_striker": "O Bennett",
+       "runs": {
+        "batter": 1,
+        "extras": 0,
+        "total": 1
+       }
+      },
+      {
+       "actual_delivery": "19.2",
+       "batter": "O Bennett",
+       "bowler": "DL Fernando",
+       "non_striker": "W Khumalo",
+       "runs": {
+        "batter": 0,
+        "extras": 0,
+        "total": 0
+       }
+      },
+      {
+       "actual_delivery": "19.3",
+       "batter": "O Bennett",
+       "bowler": "DL Fernando",
+       "non_striker": "W Khumalo",
+       "runs": {
+        "batter": 1,
+        "extras": 0,
+        "total": 1
+       }
+      },
+      {
+       "actual_delivery": "19.4",
+       "batter": "W Khumalo",
+       "bowler": "DL Fernando",
+       "non_striker": "O Bennett",
+       "runs": {
+        "batter": 0,
+        "extras": 0,
+        "total": 0
+       }
+      },
+      {
+       "actual_delivery": "19.5",
+       "batter": "W Khumalo",
+       "bowler": "DL Fernando",
+       "non_striker": "O Bennett",
+       "runs": {
+        "batter": 2,
+        "extras": 0,
+        "total": 2
+       }
+      },
+      {
+       "actual_delivery": "19.6",
+       "batter": "W Khumalo",
+       "bowler": "DL Fernando",
+       "non_striker": "O Bennett",
+       "runs": {
+        "batter": 1,
+        "extras": 0,
+        "total": 1
+       }
+      }
+     ]
+    }
+   ],
+   "powerplays": [
+    {
+     "from": 0.1,
+     "to": 5.6,
+     "type": "mandatory"
+    }
+   ],
+   "target": {
+    "overs": 20,
+    "runs": 157
+   }
+  }
+ ]
+}

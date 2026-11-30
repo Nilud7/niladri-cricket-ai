@@ -1,0 +1,89 @@
+# Documentation for the three views the model may query.
+#
+# Single source of truth for:
+#   - the "Views" section of prompts/stats/sql_system.md, and
+#   - GET /api/stats/schema (the help panel in the UI).
+#
+# tests/stats/test_schema_docs.py compares this file with the live database,
+# so a column added to scripts/sql/views.sql must be documented here.
+
+version: 1
+
+views:
+  v_balls:
+    description: >-
+      One row per delivery, super overs excluded. Use it for every batting,
+      bowling and matchup statistic.
+    columns:
+      match_id: {type: VARCHAR, description: "Match identifier. Join key to v_matches."}
+      competition: {type: VARCHAR, description: "Competition name."}
+      season: {type: VARCHAR, description: "Season label as published, for example '2023' or '2007/08'. Prefer match_year for year filters."}
+      match_year: {type: INTEGER, description: "Calendar year the match was played."}
+      match_date: {type: DATE, description: "Date of the match."}
+      venue: {type: VARCHAR, description: "Ground name. Spellings vary, so match with ILIKE unless exact names were resolved for you."}
+      city: {type: VARCHAR, description: "City of the venue. Can be NULL."}
+      innings_no: {type: INTEGER, description: "1 for the side batting first, 2 for the chase."}
+      batting_team: {type: VARCHAR, description: "Team batting on this delivery."}
+      bowling_team: {type: VARCHAR, description: "Team bowling on this delivery."}
+      over_no: {type: INTEGER, description: "Over number, 1 to 20."}
+      ball_in_over: {type: INTEGER, description: "Position of the delivery within the over, counting wides and no-balls."}
+      phase: {type: VARCHAR, description: "'powerplay' (overs 1-6), 'middle' (7-15) or 'death' (16-20)."}
+      batter: {type: VARCHAR, description: "Batter on strike, as a scorecard name such as 'RG Sharma'."}
+      batting_hand: {type: VARCHAR, description: "Striker's batting hand, 'left' or 'right'. NULL when not recorded."}
+      bowler: {type: VARCHAR, description: "Bowler, as a scorecard name."}
+      bowling_arm: {type: VARCHAR, description: "Bowler's arm, 'left' or 'right'. NULL when not recorded."}
+      bowling_category: {type: VARCHAR, description: "'pace' or 'spin'. NULL when not recorded."}
+      bowling_style: {type: VARCHAR, description: "Detailed style from the value catalog. NULL when not recorded."}
+      non_striker: {type: VARCHAR, description: "Batter at the non-striker's end."}
+      batter_runs: {type: INTEGER, description: "Runs credited to the striker on this delivery."}
+      extras_wides: {type: INTEGER, description: "Wide runs on this delivery: 1, or more when the batters ran or it went for four. 0 when not a wide."}
+      extras_noballs: {type: INTEGER, description: "No-ball runs on this delivery, normally 1. 0 when not a no-ball."}
+      extras_byes: {type: INTEGER, description: "Bye runs."}
+      extras_legbyes: {type: INTEGER, description: "Leg-bye runs."}
+      extras_penalty: {type: INTEGER, description: "Penalty runs."}
+      total_runs: {type: INTEGER, description: "All runs added to the team total by this delivery."}
+      runs_conceded: {type: INTEGER, description: "Runs charged to the bowler: batter runs plus wides and no-balls."}
+      is_legal_ball: {type: BOOLEAN, description: "False for wides and no-balls. Six legal balls make an over."}
+      is_batter_ball: {type: BOOLEAN, description: "True when the delivery counts as a ball faced (everything except wides)."}
+      is_dot: {type: BOOLEAN, description: "Legal ball with no runs of any kind."}
+      is_four: {type: BOOLEAN, description: "Striker hit a boundary four."}
+      is_six: {type: BOOLEAN, description: "Striker hit a six."}
+      is_wicket: {type: BOOLEAN, description: "A batter was dismissed on this delivery (any kind, including run out)."}
+      is_bowler_wicket: {type: BOOLEAN, description: "Dismissal credited to the bowler (run outs excluded)."}
+      wicket_kind: {type: VARCHAR, description: "How the batter was out. NULL when no wicket fell."}
+      player_out: {type: VARCHAR, description: "Batter dismissed. On a run out this can be the non-striker."}
+
+  v_matches:
+    description: >-
+      One row per match. Use it for results, tosses, venues and awards.
+    columns:
+      match_id: {type: VARCHAR, description: "Match identifier. Join key to v_balls."}
+      competition: {type: VARCHAR, description: "Competition name."}
+      season: {type: VARCHAR, description: "Season label as published."}
+      match_year: {type: INTEGER, description: "Calendar year the match was played."}
+      match_date: {type: DATE, description: "Date of the match."}
+      venue: {type: VARCHAR, description: "Ground name."}
+      city: {type: VARCHAR, description: "City of the venue. Can be NULL."}
+      team1: {type: VARCHAR, description: "One of the two teams (order has no meaning)."}
+      team2: {type: VARCHAR, description: "The other team."}
+      toss_winner: {type: VARCHAR, description: "Team that won the toss."}
+      toss_decision: {type: VARCHAR, description: "'bat' or 'field'."}
+      winner: {type: VARCHAR, description: "Winning team. NULL when there was no result. For a tie, the super-over winner."}
+      result: {type: VARCHAR, description: "'win', 'tie' or 'no result'."}
+      win_by_runs: {type: INTEGER, description: "Margin when the side batting first won. Otherwise NULL."}
+      win_by_wickets: {type: INTEGER, description: "Margin when the chasing side won. Otherwise NULL."}
+      method: {type: VARCHAR, description: "'D/L' when the target was revised for rain. Otherwise NULL."}
+      player_of_match: {type: VARCHAR, description: "Player of the match, as a scorecard name."}
+      is_super_over_match: {type: BOOLEAN, description: "True when the match went to a super over."}
+
+  v_players:
+    description: >-
+      One row per player. Use it to look players up or list them by attribute.
+    columns:
+      player_id: {type: VARCHAR, description: "Stable player identifier."}
+      name: {type: VARCHAR, description: "Scorecard name, the value used in v_balls and v_matches."}
+      full_name: {type: VARCHAR, description: "Common full name when known, otherwise the scorecard name."}
+      batting_hand: {type: VARCHAR, description: "'left' or 'right'. NULL when not recorded."}
+      bowling_arm: {type: VARCHAR, description: "'left' or 'right'. NULL when not recorded."}
+      bowling_category: {type: VARCHAR, description: "'pace' or 'spin'. NULL when not recorded."}
+      bowling_style: {type: VARCHAR, description: "Detailed style from the value catalog. NULL when not recorded."}
