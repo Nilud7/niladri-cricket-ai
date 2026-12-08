@@ -204,3 +204,10 @@ within each section.
     the most-capped player would usually be right and occasionally badly
     wrong, so the app asks. The buttons list the most-played players first, at
     most six, and say how many more share the name.
+
+## Deployment (addendum)
+
+58. **Render region moved from Singapore to Oregon** because Gemini rejected
+    requests from Render's Singapore IPs with "User location is not
+    supported". Costs ~200-300 ms extra per model call from India;
+    acceptable.

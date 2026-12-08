@@ -96,7 +96,7 @@ needed for the free plan.
 **2. Create the service from the Blueprint.** In the Render dashboard choose
 **New → Blueprint**, connect the `niladri-cricket-ai` repository and select it. Render
 reads `render.yaml` and shows one web service called `niladri-cricket-ai` on the
-**Free** plan in **Singapore**.
+**Free** plan in **Oregon**.
 
 * Check it says **Free**. `render.yaml` sets `plan: free`; without it Render
   would pick a paid instance.
@@ -151,6 +151,7 @@ commit`), including a fresh download of the IPL data.
 | Health check failing, `db_ok: false` | Database missing from the image | Check the build log for the `build_db` step |
 | `key_configured: false` | Key not set | Add `GEMINI_API_KEY` in the Environment tab, then redeploy |
 | Port errors | The app ignored `$PORT` | The Dockerfile `CMD` must use `${PORT:-7860}`; a test checks this |
+| Gemini says 'User location is not supported for the API use' | Google blocks some cloud server addresses, including Render's Singapore region | Use Oregon. Render can't change a service's region, so delete the service and let the Blueprint recreate it |
 
 ## If you outgrow the free plan
 

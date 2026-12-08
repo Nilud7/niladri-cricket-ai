@@ -12,7 +12,7 @@ services:
     # Must be explicit: without it Render picks a paid plan.
     plan: free
     # Closest region to India. It cannot be changed after creation.
-    region: singapore
+    region: oregon
     dockerfilePath: ./Dockerfile
     dockerContext: .
     healthCheckPath: /healthz
