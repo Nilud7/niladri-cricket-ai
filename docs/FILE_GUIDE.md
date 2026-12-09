@@ -81,6 +81,7 @@ cricket-ai/
 | `http.py` | Checks that what the browser sent is proper JSON and clean text (no hidden control characters). | `json_body()` requiring `application/json`; `clean_text()` length and character validation. |
 | `security.py` | The building's locks and guards: size limits, a speed limit on requests, and rules telling the browser not to run anything suspicious. | Body size cap, Flask-Limiter on `/api/*`, CSP and other security headers, optional ProxyFix. |
 | `names.py` | Knows every player's name and finds the right one even if you type "Kohli", "V Kohli" or "Virat Kohli". If two players fit, it asks instead of guessing. | Accent/initial folding, exact/token/initials matching, fuzzy suggestions that never auto-resolve, cached per data version. |
+| `teams.py` | Knows that "KKR" and "Kolkata Knight Riders" are the same team, so a clip that names one supports copy that uses the other. | Reads `data/seed/team_aliases.csv`; returns every name and alias of the teams a text mentions. |
 | `vocabulary.py` + `common_words.txt` | A list of ordinary English words, so "Short" in "short balls" is not mistaken for a player called Short. | Common-word lookup used by the resolver and the grounding check. |
 
 ### `app/core/llm/`: talking to the robot

@@ -14,6 +14,7 @@ acceptable; silently passing an invented score is not.
 from __future__ import annotations
 
 import re
+import unicodedata
 from collections.abc import Iterable
 from dataclasses import dataclass
 
@@ -28,6 +29,59 @@ _FORMAT_TOKENS = re.compile(r"\b(?:T20I?s?|U-?19|ODIs?)\b", re.IGNORECASE)
 _WORD = re.compile(r"[^\W\d_](?:[^\W_]|['’.\-](?=[^\W_]))*", re.UNICODE)
 _POSSESSIVE = re.compile(r"['\u2019]s$")
 _QUOTED = re.compile(r"[\"“]([^\"“”]{3,})[\"”]")
+# Hashtags are tags, not claims: "#IPL2025" or "#TATAIPL" names nobody.
+_HASHTAG = re.compile(r"(?<!\w)#\w+")
+_SENTENCE_STOPS = ".!?…:"
+# Skipped when looking back for the end of the previous sentence.
+_OPENING_MARKS = "\"'“”‘’([{«"
+
+# Ordinary words that clip copy often opens a sentence with ("Check out...",
+# "Relive the over"). A sentence-initial capital says nothing about whether a
+# word is a name, so these, words in common_words.txt and words the input
+# uses in lower case all count as ordinary there. Anything else, such as a
+# player's surname, is still checked.
+_SENTENCE_OPENERS = frozenset(
+    [
+        "check",
+        "catch",
+        "relive",
+        "rewind",
+        "replay",
+        "revisit",
+        "enjoy",
+        "witness",
+        "look",
+        "listen",
+        "join",
+        "follow",
+        "grab",
+        "stream",
+        "tune",
+        "meet",
+        "take",
+        "get",
+        "keep",
+        "cheer",
+        "vote",
+        "share",
+        "drop",
+        "comment",
+        "tag",
+        "guess",
+        "spot",
+        "imagine",
+        "remember",
+        "behold",
+        "presenting",
+        "introducing",
+        "here's",
+        "there's",
+        "that's",
+        "it's",
+        "let's",
+        "don't",
+    ]
+)
 
 # Words that stand for a number in cricket copy. Only applied to *sources*, so
 # "brings up his fifty" supports a draft that says "50".
@@ -195,10 +249,19 @@ def check_grounding(
         supported_terms.update(_fold(part) for part in _name_parts(word))
 
     missing_numbers = _unique(n for n in numbers_in(text) if n not in supported_numbers)
+    name_text = _HASHTAG.sub(" ", text)
+    lower_case_words = {
+        word.casefold() for word in [*source_words, *_words(name_text)] if word.islower()
+    }
     missing_names = _unique(
-        word
-        for word in _words(text)
-        if word[0].isupper() and not _is_supported_name(word, supported_terms)
+        match.group()
+        for match in _WORD.finditer(name_text)
+        if match.group()[0].isupper()
+        and not _is_supported_name(match.group(), supported_terms)
+        and not (
+            _starts_sentence(name_text, match.start())
+            and _is_ordinary_opener(match.group(), lower_case_words)
+        )
     )
 
     folded_source = _squash(source_text)
@@ -210,6 +273,27 @@ def check_grounding(
         names=tuple(missing_names),
         quotes=tuple(missing_quotes),
     )
+
+
+def _starts_sentence(text: str, start: int) -> bool:
+    """True when the word at ``start`` opens the text or a sentence.
+
+    Looks back past spaces, opening quotes and brackets, and symbols such as
+    emoji to the previous character that matters.
+    """
+    for char in reversed(text[:start]):
+        if char in "\n\r":
+            return True
+        if char.isspace() or char in _OPENING_MARKS or unicodedata.category(char)[0] == "S":
+            continue
+        return char in _SENTENCE_STOPS
+    return True
+
+
+def _is_ordinary_opener(word: str, lower_case_words: set[str]) -> bool:
+    """A sentence-initial word that is ordinary once its capital is ignored."""
+    folded = _fold(_POSSESSIVE.sub("", word))
+    return folded in _SENTENCE_OPENERS or folded in lower_case_words or is_common_word(folded)
 
 
 def unsupported_numbers(

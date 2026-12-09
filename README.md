@@ -183,9 +183,10 @@ dropped key detail, such as "needed 29 from the last over".
   about 60% of balls bowled. Deliveries by unlisted bowlers drop out of
   matchup questions such as "against left-arm spin"; the app says so in its
   caveats.
-* **Grounding warnings** in the clip drafter flag team abbreviations (KKR),
-  hashtags (#IPL2023) and capitalised sentence starts as possible inventions.
-  They are warnings, not blocks, but they add noise for the editor.
+* **Grounding warnings** in the clip drafter are word-level checks. Team
+  aliases, hashtags and ordinary words that open a sentence are no longer
+  flagged, but an unusual capitalised word can still be, and a name inside a
+  hashtag is not checked. They are warnings, not blocks.
 * **Men's T20 IPL only.** Super overs are excluded from all statistics.
 * **Shared free quota.** Every visitor to a public demo shares one Gemini
   free-tier key, so a busy demo will show "try again" messages. Gemini's free

@@ -211,3 +211,29 @@ within each section.
     requests from Render's Singapore IPs with "User location is not
     supported". Costs ~200-300 ms extra per model call from India;
     acceptable.
+
+## v1.1 fixes (addendum)
+
+59. **Stats answers do not restate the row count.** The answer prompt asked
+    the model to "say how many rows the table has" and, when truncated, that
+    "only the first N rows are shown". On a top-10 question that read as if
+    data were missing. Both rules are gone (`stats/answer_system` version 2,
+    which also changes the answer cache key and the eval cache key), the
+    `truncated` flag is no longer sent to the model, and the code strips any
+    such sentence the model writes anyway. A truncation caveat is now added by
+    the code, and only when the app's own `max_rows` cap cut rows off; a
+    `LIMIT` the query asked for is the answer, not a truncation. The table
+    heading keeps its "(N rows)" note.
+60. **The Stats page says which seasons it covers.** The line under the intro
+    reads the first and last `match_year` from the database (the cached
+    reference built once per database version), because the database is
+    rebuilt from Cricsheet on every deploy. No year is written in code.
+61. **Clip grounding ignores three kinds of false alarm.** Any name or alias
+    of a team the clip mentions counts as grounded (from
+    `data/seed/team_aliases.csv`, via `app/core/teams.py`); hashtags are not
+    checked for names; and a capitalised word that opens a sentence is
+    excused when it is an ordinary word (the common-word list, a short list
+    of copy openers such as "Check" and "Relive", or a word the input uses in
+    lower case). A player's name that is not in the clip is still flagged,
+    including at the start of a sentence. The cost: a name written only
+    inside a hashtag is no longer checked.

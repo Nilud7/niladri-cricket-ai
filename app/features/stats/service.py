@@ -185,6 +185,7 @@ def ask(question: Any, *, use_cache: bool = True) -> dict[str, Any]:
             )
         if uses_style and not any("not recorded" in note.lower() for note in assumptions):
             caveats.append(_STYLE_CAVEAT)
+        caveats.extend(answers.truncation_caveats(result))
 
     response = _response(
         status=status,
@@ -277,7 +278,6 @@ def _summarise(
         "columns": result.columns,
         "rows": result.rows[:ANSWER_ROWS],
         "row_count": len(result.rows),
-        "truncated": result.truncated,
         "notes": notes,
     }
     budget.spend()
@@ -294,8 +294,11 @@ def _summarise(
         return fallback, [], [f"A written summary is unavailable right now. {exc.message}"]
 
     draft = AnswerDraft.model_validate(reply.parsed)
-    caveats = list(draft.caveats)
-    quoted = " ".join([draft.answer, *(number.value for number in draft.key_numbers)])
+    # The prompt asks for no row-count filler; this enforces it, because a
+    # "first 10 rows" caveat on a top-10 answer reads as if data were missing.
+    answer_text = answers.strip_row_count_filler(draft.answer) or fallback
+    caveats = [kept for c in draft.caveats if (kept := answers.strip_row_count_filler(c))]
+    quoted = " ".join([answer_text, *(number.value for number in draft.key_numbers)])
     unverified = unsupported_numbers(
         quoted, answers.numeric_values(result, ANSWER_ROWS), context=[question, guarded.sql]
     )
@@ -306,7 +309,7 @@ def _summarise(
             + ", ".join(unverified)
             + ". Trust the table."
         )
-    return draft.answer.strip(), [number.model_dump() for number in draft.key_numbers], caveats
+    return answer_text, [number.model_dump() for number in draft.key_numbers], caveats
 
 
 def _response(
@@ -382,6 +385,22 @@ def example_questions() -> list[str]:
     except (OSError, yaml.YAMLError) as exc:
         raise ServiceMisconfigured(detail="prompts/stats/examples.yaml is unreadable") from exc
     return [str(item) for item in data.get("examples", [])]
+
+
+def coverage_line() -> str | None:
+    """One line for the page saying which seasons the data covers.
+
+    The years come from the database (the reference is built once per
+    database version), never from code: the database is rebuilt from
+    Cricsheet on every deploy. ``None`` before the database exists.
+    """
+    try:
+        reference = load_reference()
+    except AppError:
+        return None
+    if not reference.min_year or not reference.max_year:
+        return None
+    return f"Covers every men's IPL match from {reference.min_year} to {reference.max_year}."
 
 
 def schema_info() -> dict[str, Any]:

@@ -9,6 +9,7 @@ The strings here are fixed user-interface messages, not prompts.
 
 from __future__ import annotations
 
+import re
 from typing import Any
 
 from app.core.db import QueryResult
@@ -80,12 +81,61 @@ def single_row_answer(
 
 
 def table_fallback_answer(result: QueryResult) -> str:
-    """Used for multi-row results when no model summary is available."""
-    count = len(result.rows)
-    answer = f"The query returned {count} rows, shown in the table below."
-    if result.truncated:
-        answer += " More rows matched than can be shown."
-    return answer
+    """Used for multi-row results when no model summary is available.
+
+    The row count is not restated: the table heading shows it, and
+    :func:`truncation_caveats` reports rows the app cut off.
+    """
+    return "The results are in the table below."
+
+
+def truncation_caveats(result: QueryResult) -> list[str]:
+    """A caveat only when the app itself cut rows off (the ``max_rows`` cap).
+
+    A ``LIMIT`` the query asked for (a top-10 list) is the answer, not a
+    truncation, and gets no caveat.
+    """
+    if not result.truncated:
+        return []
+    return [
+        f"Only the first {len(result.rows)} rows are shown: more rows matched. "
+        "Add a filter to narrow the question."
+    ]
+
+
+# Row-count filler a summary model tends to add. The table heading already
+# shows the count, and real truncation gets its own caveat from the code.
+_ROWS = r"\d[\d,]*\s+(?:rows?|entries|results|records)"
+_FILLER_SENTENCE = re.compile(
+    r"\b(?:table|result|results|query|data|list)\s+"
+    r"(?:contains|contained|has|had|have|returned|returns|includes|included|shows|showed|lists)\s+"
+    + _ROWS
+    + r"|\bonly\s+the\s+(?:first|top)\s+"
+    + _ROWS
+    + r"\s+(?:are|is|were|was)\s+(?:shown|displayed|listed|included|returned)",
+    re.IGNORECASE,
+)
+_FILLER_CLAUSE = re.compile(
+    r",?\s+(?:and|but|though|although)\s+only\s+the\s+(?:first|top)\s+"
+    + _ROWS
+    + r"\s+(?:are|is|were|was)\s+(?:shown|displayed|listed|included|returned)",
+    re.IGNORECASE,
+)
+# A sentence ends at . ! or ? followed by a space; "178.72" is not split.
+_SENTENCE_END = re.compile(r"(?<=[.!?])\s+")
+
+
+def strip_row_count_filler(text: str) -> str:
+    """Remove "The table contains N rows." and "...only the first N rows are
+    shown." from a model-written summary or caveat. Anything else is kept."""
+    kept: list[str] = []
+    for sentence in _SENTENCE_END.split(text.strip()):
+        trimmed = _FILLER_CLAUSE.sub("", sentence)
+        if _FILLER_SENTENCE.search(trimmed):
+            continue
+        if trimmed:
+            kept.append(trimmed)
+    return " ".join(kept)
 
 
 def sample_caveats(result: QueryResult) -> list[str]:

@@ -11,7 +11,8 @@ services:
     runtime: docker
     # Must be explicit: without it Render picks a paid plan.
     plan: free
-    # Closest region to India. It cannot be changed after creation.
+    # Oregon: Gemini rejected requests from Render's Singapore IPs
+    # (see docs/DECISIONS.md 58). A region can't be changed after creation.
     region: oregon
     dockerfilePath: ./Dockerfile
     dockerContext: .

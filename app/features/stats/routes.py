@@ -18,7 +18,12 @@ bp = Blueprint("stats", __name__)
 @bp.get("/stats")
 def stats_page():
     """Serve the single-page stats assistant."""
-    return render_template("stats.html", active="stats", max_chars=service.MAX_QUESTION_CHARS)
+    return render_template(
+        "stats.html",
+        active="stats",
+        max_chars=service.MAX_QUESTION_CHARS,
+        coverage=service.coverage_line(),
+    )
 
 
 @bp.post("/api/stats/ask")

@@ -8,6 +8,7 @@
     Ask about batting, bowling, matchups or results. The answer comes with the SQL that produced it,
     so you can check exactly what was counted.
   </p>
+  {% if coverage %}<p id="data-coverage" class="hint">{{ coverage }}</p>{% endif %}
 </section>
 
 <form id="ask-form" class="ask-form" novalidate>

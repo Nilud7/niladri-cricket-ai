@@ -32,6 +32,7 @@ from app.core import llm, prompts
 from app.core.errors import AppError, InvalidInput, LLMBadOutput, LLMError, NotFound
 from app.core.logging import current_trace
 from app.core.names import load_player_index
+from app.core.teams import terms_for_teams_in
 from app.core.validators.text_limits import normalize, suggest_trim
 from app.features.clips import review_store
 from app.features.clips.language import detect_language
@@ -453,6 +454,11 @@ def _check_sources(stored: dict[str, Any]) -> Sources:
     allowed_terms: list[str] = []
     for entry in stored.get("canonical") or []:
         allowed_terms.extend(str(v) for v in (entry.get("name"), entry.get("scorecard_name")) if v)
+    # A team named in any form supports every other form ("KKR" for
+    # "Kolkata Knight Riders").
+    allowed_terms.extend(
+        terms_for_teams_in(texts, runtime.settings().seed_dir / "team_aliases.csv")
+    )
     return Sources(
         texts=tuple(t for t in texts if t),
         allowed_numbers=tuple(allowed_numbers),

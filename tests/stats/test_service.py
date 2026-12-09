@@ -8,7 +8,10 @@ from __future__ import annotations
 
 import pytest
 
+from app import runtime
 from app.core.errors import GuardRejected, InvalidInput, LLMUnavailable, Unanswerable
+from app.core.llm import LLMClient
+from app.features.stats import answer as answers
 from app.features.stats import service
 from tests.helpers import (
     STRIKE_RATE_SQL,
@@ -234,3 +237,60 @@ def test_single_row_answer_names_the_resolved_player(fake):
     )
     result = ask("Rohan Mehta runs")
     assert result["answer"] == "RD Mehta: runs 61, balls 36."
+
+
+# --------------------------------------------------------------------------
+# Row-count filler (v1.1)
+# --------------------------------------------------------------------------
+TOP_TEN_SQL = (
+    "SELECT batter, SUM(batter_runs) AS runs FROM v_balls "
+    "GROUP BY batter ORDER BY runs DESC, batter LIMIT 10"
+)
+
+
+def test_top_ten_answer_has_no_row_count_filler(fake):
+    fake.queue(
+        sql_reply(TOP_TEN_SQL, assumptions=["Showing the top 10 run scorers."]),
+        answer_reply(
+            "T Okafor leads with 98 runs, and only the first 10 rows are shown. "
+            "The table contains 10 rows.",
+            caveats=["Only the first 10 rows are shown."],
+        ),
+    )
+    result = ask("Most runs")
+    assert result["answer"] == "T Okafor leads with 98 runs."
+    assert not result["truncated"]
+    written = " ".join([result["answer"], *result["caveats"]]).casefold()
+    assert "the table contains" not in written
+    assert "only the first" not in written
+
+
+def test_the_answer_prompt_no_longer_asks_for_row_counts(fake):
+    fake.queue(sql_reply(TOP_TEN_SQL), answer_reply("T Okafor leads with 98 runs."))
+    ask("Most runs")
+    system, payload = fake.calls[1].system, fake.calls[1].user
+    assert "how many rows the table has" not in system
+    assert "only the first" not in system
+    assert '"truncated"' not in payload
+
+
+def test_rows_cut_off_by_the_app_still_get_a_caveat(make_settings, fake):
+    settings = make_settings(MAX_ROWS="2")
+    client = LLMClient(settings, providers={"fake": fake}, sleep=lambda _seconds: None)
+    runtime.init(settings, llm_client=client, configure_logs=False)
+    fake.queue(
+        sql_reply("SELECT batter, SUM(batter_runs) AS runs FROM v_balls GROUP BY batter"),
+        answer_reply("T Okafor leads with 98 runs."),
+    )
+    result = ask("Runs by every batter")
+    assert result["truncated"] and result["row_count"] == 2
+    assert any("Only the first 2 rows are shown" in caveat for caveat in result["caveats"])
+
+
+def test_filler_stripping_keeps_real_content():
+    strip = answers.strip_row_count_filler
+    assert strip("V Kohli: strike rate 178.72. The query returned 12 rows.") == (
+        "V Kohli: strike rate 178.72."
+    )
+    assert strip("Kohli has 10 results with the bat.") == "Kohli has 10 results with the bat."
+    assert strip("The table contains 3 rows.") == ""

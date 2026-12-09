@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+from app.core import db
 from app.core.errors import LLMRateLimited
 from tests.helpers import STRIKE_RATE_SQL, sql_reply, unanswerable_reply
 
@@ -47,3 +48,9 @@ def test_examples_and_schema_endpoints(client):
     assert client.get("/api/stats/examples").get_json()["examples"]
     views = client.get("/api/stats/schema").get_json()["views"]
     assert {v["name"] for v in views} == {"v_balls", "v_matches", "v_players"}
+
+
+def test_stats_page_states_the_seasons_from_the_database(client):
+    first, last = db.run_internal("SELECT min(match_year), max(match_year) FROM v_matches").rows[0]
+    page = client.get("/stats").get_data(as_text=True)
+    assert f"Covers every men&#39;s IPL match from {first} to {last}." in page

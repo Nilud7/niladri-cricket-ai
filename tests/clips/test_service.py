@@ -234,3 +234,10 @@ def test_editing_then_approving_counts_as_edited(fake):
 def test_export_rejects_bad_arguments(clip_id, fmt):
     with pytest.raises((InvalidInput, NotFound)):
         service.export(clip_id, fmt)
+
+
+def test_team_aliases_of_teams_in_the_clip_count_as_sources():
+    # The fixture alias file maps "NF" to Northern Falcons and "CK" to Coastal Kings.
+    sources = service._check_sources({"clip_text": "Northern Falcons win by 5 runs"})
+    assert "nf" in sources.allowed_terms
+    assert "ck" not in sources.allowed_terms

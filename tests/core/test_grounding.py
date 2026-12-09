@@ -2,6 +2,8 @@
 
 from __future__ import annotations
 
+from app.config import REPO_ROOT
+from app.core.teams import terms_for_teams_in
 from app.core.validators.grounding import check_grounding, numbers_in, unsupported_numbers
 
 SOURCE = "Rohan Mehta hits a six over long-on in the 18th over to bring up his fifty."
@@ -48,7 +50,7 @@ def test_capitalised_everyday_words_are_not_names():
 
 def test_possessives_hyphens_and_hashtags_are_understood():
     assert check_grounding("Mehta's fifty #RohanMehta", [SOURCE]).names == ()
-    assert check_grounding("#ViratKohli seals it", [SOURCE]).names == ("ViratKohli",)
+    assert check_grounding("Kohli seals it", [SOURCE]).names == ("Kohli",)
     assert check_grounding("A Mehta-led chase", [SOURCE]).names == ()
 
 
@@ -95,3 +97,59 @@ def test_numbers_from_the_question_or_sql_are_allowed():
 
 def test_an_invented_figure_is_reported():
     assert unsupported_numbers("He averages 55.3", [41.2, 3000]) == ["55.3"]
+
+
+# --------------------------------------------------------------------------
+# False positives fixed in v1.1
+# --------------------------------------------------------------------------
+SEED_ALIASES = REPO_ROOT / "data" / "seed" / "team_aliases.csv"
+KKR_SOURCE = "Rohan Mehta hits a six for Kolkata Knight Riders to bring up his fifty."
+
+
+def test_a_team_abbreviation_is_grounded_by_the_full_name():
+    terms = terms_for_teams_in([KKR_SOURCE], SEED_ALIASES)
+    assert "kkr" in terms and "Kolkata Knight Riders" in terms
+    report = check_grounding("KKR's Mehta reaches fifty", [KKR_SOURCE], allowed_terms=terms)
+    assert report.names == ()
+
+
+def test_a_full_name_is_grounded_by_the_abbreviation():
+    terms = terms_for_teams_in(["CSK need 12 off the last over"], SEED_ALIASES)
+    report = check_grounding(
+        "Chennai Super Kings need 12", ["CSK need 12 off the last over"], allowed_terms=terms
+    )
+    assert report.names == ()
+
+
+def test_a_team_the_clip_does_not_mention_is_still_flagged():
+    terms = terms_for_teams_in([KKR_SOURCE], SEED_ALIASES)
+    report = check_grounding("Mehta sinks CSK", [KKR_SOURCE], allowed_terms=terms)
+    assert report.names == ("CSK",)
+
+
+def test_hashtags_are_not_checked_as_names():
+    report = check_grounding("Mehta's fifty #IPL2025 #TATAIPL #T20Cricket", [SOURCE])
+    assert report.names == ()
+
+
+def test_a_name_outside_a_hashtag_is_still_flagged():
+    report = check_grounding("Kohli watches Mehta's fifty #IPL2025", [SOURCE])
+    assert report.names == ("Kohli",)
+
+
+def test_ordinary_words_opening_a_sentence_are_not_names():
+    report = check_grounding("Check out Mehta's fifty. Relive the six! What a hit.", [SOURCE])
+    assert report.names == ()
+    # Also after an emoji or an opening quote.
+    assert check_grounding("🔥 Catch the six. “Relive it", [SOURCE]).names == ()
+
+
+def test_a_real_name_opening_a_sentence_is_still_flagged():
+    report = check_grounding("Mehta reaches fifty. Kohli applauds.", [SOURCE])
+    assert report.names == ("Kohli",)
+    assert check_grounding("Kohli applauds Mehta", [SOURCE]).names == ("Kohli",)
+
+
+def test_an_opener_word_in_mid_sentence_is_still_checked():
+    # "Check" is only excused where a capital tells us nothing.
+    assert check_grounding("Mehta and Check", [SOURCE]).names == ("Check",)

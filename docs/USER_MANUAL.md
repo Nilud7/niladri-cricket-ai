@@ -37,7 +37,7 @@ Examples that work well:
 |---|---|
 | **Answer** | One or two sentences. For a single-row result it is filled in from the numbers directly, without the model. For a list or table, the model writes a summary and the app checks that every number in it appears in the table |
 | **Assumptions made** | How the app read your question, e.g. "Matched 'Kohli' to V Kohli", "Dismissals count wickets credited to the bowler; run outs are excluded" |
-| **Worth knowing** | Caveats: small samples (under 30 balls), missing style data, or a summary number that could not be matched to the table ("Trust the table") |
+| **Worth knowing** | Caveats: small samples (under 30 balls), missing style data, rows cut off by the 200-row cap, or a summary number that could not be matched to the table ("Trust the table") |
 | **SQL that produced it** | The exact query that ran. **Copy SQL** puts it on your clipboard |
 | **Model calls** | How many model calls this answer used (never more than 3) and which provider answered |
 | **Result table** | The rows the query returned (at most 200). "More rows matched than can be shown" appears if there were more |
